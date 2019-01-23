@@ -12,9 +12,10 @@
 Retrieves a list of orders.
 
 Examples:
-* [Get all orders](#example-1---retrieve-all-orders)
-* [Get Orders with specified IDs](#example-2---get-orders-with-ids)
-* [Get orders created at after specified date](#example-3---get-orders-with-min-created_at)
+1. [Get all orders](#example-1---retrieve-all-orders)
+2. [Get Orders with specified IDs](#example-2---get-orders-with-ids)
+3. [Get orders created at after specified date](#example-3---get-orders-with-min-created_at_min)
+4. [Get orders with invalid date format](#example-4---get-orders-with-invalid-created_at_min)
 
 Optional query parameters list:
 
@@ -267,7 +268,7 @@ Response:
 }
 ```
 
-#### Example 3 - Get orders with min created_at
+#### Example 3 - Get orders with min created_at_min
 
 **GET /v1/orders?created_at_min=2019-01-22T15:40:15-01:00**
 
@@ -349,6 +350,17 @@ Response:
     ]
 }
 ```
+#### Example 4 - Get orders with invalid created_at_min
+
+**GET /v1/orders?created_at_min=9999-99-99**
+
+Response:
+```
+{
+    "error": "created_at_min: Invalid ISO 8601 date."
+}
+```
+
 
 ### GET /v1/orders/{order_id}
 
