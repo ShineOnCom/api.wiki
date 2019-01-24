@@ -25,19 +25,8 @@
     </tr>
 
     <tr>
-        <td>cancel_reason</td>
-        <td>
-            <pre>"cancel_reason": "customer"</pre>
-            <p>The reason why the order was canceled.</p>
-        </td>
-    </tr>
-
-    <tr>
-        <td>cancel_reason</td>
-        <td>
-            <pre>"cancel_reason": "customer"</pre>
-            <p>The reason why the order was canceled.</p>
-        </td>
+        <td>1</td>
+        <td>2</td>
     </tr>
 
     </tbody>
