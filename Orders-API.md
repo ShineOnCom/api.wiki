@@ -3,8 +3,7 @@
     <tr>
         <td>billing_address</td>
         <td>
-<pre>
-"billing_address": {
+<pre>"billing_address": {
     "address1": "2259 Park Ct",
     "address2": "Apartment 5",
     "city": "Drayton Valley",
@@ -20,12 +19,11 @@
     "country_code": "CA",
     "latitude": "45.41634",
     "longitude": "-75.6868"
-}
-</pre>
+}</pre>
             <p> The mailing address associated with the payment method.</p>
         </td>
     </tr>
-    
+
     <tr>
         <td>cancel_reason</td>
         <td>
