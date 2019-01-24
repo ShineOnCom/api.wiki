@@ -8,6 +8,27 @@
 
 * [**POST /v1/orders** - Creates an order](#post-v1orders)
 
+### Errors
+
+All errors will return a status code greather than or equal to 400.
+
+The body of the response will have an key "error" with a string as a value.
+
+Examples:
+```
+// 422 Status Code
+{
+    "error": "created_at_min: Invalid ISO 8601 date."
+}
+```
+
+```
+// 401 Status Code
+{
+    "error": "Unauthenticated."
+}
+```
+
 ### GET /v1/orders
 Retrieves a list of orders.
 
@@ -366,6 +387,12 @@ Response:
 
 Retrieves a specific order
 
+Examples:
+1. [Get a valid order](#example-1---get-a-valid-order)
+2. [Get a non-existing order](#example-2---get-a-non-existing-order)
+
+#### Example 1 - Get a valid order
+
 **GET /v1/orders/20018**
 
 Response:
@@ -442,6 +469,17 @@ Response:
         },
         "fulfillments": []
     }
+}
+```
+
+#### Example 2 - Get a non-existing order
+
+**GET /v1/orders/99999**
+
+Response:
+```
+{
+    "error": "Not Found."
 }
 ```
 
@@ -531,6 +569,15 @@ Response:
 ### POST /v1/orders
 
 Creates an order
+
+Possible Validation errors when creating an order:
+- Return a 406 if the Shipment Notification URL is missing
+- Return a 406 if the Print SKU is missing
+- Return a 422 Unprocessable entity if the body structure is invalid. There should be an "order" wrapper with nested props like "line_items", "shipping_address", "shipment_notification_url",...
+- Return a 404 if the Print SKU is not found.
+- Return a 406 if the Print URL is missing and the sku requires one
+- Return a 422 Unprocessable entity if either Print SKU or Print URL are missing altogether.
+- Return a 406 if the address is malformed.
 
 **POST /v1/orders**
 
