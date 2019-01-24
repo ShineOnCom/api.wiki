@@ -34,30 +34,6 @@
     </tr>
 
     <tr>
-        <td>cancelled_at<p><em>READ-ONLY</em></p></td>
-        <td>
-            <pre>"cancelled_at": null</pre>
-            <p>The date and time ( ISO 8601 format) when the order was canceled.</p>
-        </td>
-    </tr>
-
-    <tr>
-        <td>closed_at<p><em>READ-ONLY</em></p></td>
-        <td>
-            <pre>"closed_at": "2019-01-10T11:00:00-05:00"</pre>
-            <p>The date and time ( ISO 8601 format) when the order was closed.</p>
-        </td>
-    </tr>
-
-    <tr>
-        <td>created_at<p><em>READ-ONLY</em></p></td>
-        <td>
-            <pre>"created_at": "2019-01-10T11:00:00-05:00"</pre>
-            <p>The date and time ( ISO 8601 format) when the order was created.</p>
-        </td>
-    </tr>
-
-    <tr>
         <td>currency</td>
         <td>
             <pre>"currency": "USD"</pre>
