@@ -1,12 +1,49 @@
-### Endpoints
+## 
 
-* [**GET /v1/orders** - Retrieves a list of orders](#get-v1orders)
+* [**Order properties**](#order-properties)
+* [**Erros**](#errors)
+* [**Orders Endpoints**](#endpoints)
 
-* [**GET /v1/orders/{order_id}** - Retrieves a specific order](#get-v1ordersorder_id)
+### Order properties
 
-* [**POST /v1/orders/{order_id}/cancel** - Cancels an order](#post-v1ordersorder_idcancel)
+| --- | --- |
+| billing_address  | "billing_address": {
+                       "address1": "2259 Park Ct",
+                       "address2": "Apartment 5",
+                       "city": "Drayton Valley",
+                       "company": null,
+                       "country": "Canada",
+                       "first_name": "Christopher",
+                       "last_name": "Gorski",
+                       "phone": "(555)555-5555",
+                       "province": "Alberta",
+                       "zip": "T0E 0M0",
+                       "name": "Christopher Gorski",
+                       "province_code": "AB",
+                       "country_code": "CA",
+                       "latitude": "45.41634",
+                       "longitude": "-75.6868"
+                     }
+                     The mailing address associated with the payment method. This address is an optional field that won't be available on orders that do not require a payment method. It has the following properties:
+                     
+                     address1: The street address of the billing address.
+                     address2: An optional additional field for the street address of the billing address.
+                     city: The city, town, or village of the billing address.
+                     company: The company of the person associated with the billing address.
+                     country: The name of the country of the billing address.
+                     country_code: The two-letter code (ISO 3166-1 format) for the country of the billing address.
+                     first_name: The first name of the person associated with the payment method.
+                     last_name: The last name of the person associated with the payment method.
+                     latitude: The latitude of the billing address.
+                     longitude: The longitude of the billing address.
+                     name: The full name of the person associated with the payment method.
+                     phone: The phone number at the billing address.
+                     province: The name of the region (province, state, prefecture, …) of the billing address.
+                     province_code: The two-letter abbreviation of the region of the billing address.
+                     zip: The postal code (zip, postcode, Eircode, …) of the billing address. |
+| cancel_reason | "cancel_reason": "customer"     
+                    The reason why the order was canceled. |                 
 
-* [**POST /v1/orders** - Creates an order](#post-v1orders)
 
 ### Errors
 
@@ -28,6 +65,16 @@ Examples:
     "error": "Unauthenticated."
 }
 ```
+
+### Endpoints
+
+* [**GET /v1/orders** - Retrieves a list of orders](#get-v1orders)
+
+* [**GET /v1/orders/{order_id}** - Retrieves a specific order](#get-v1ordersorder_id)
+
+* [**POST /v1/orders/{order_id}/cancel** - Cancels an order](#post-v1ordersorder_idcancel)
+
+* [**POST /v1/orders** - Creates an order](#post-v1orders)
 
 ### GET /v1/orders
 Retrieves a list of orders.
