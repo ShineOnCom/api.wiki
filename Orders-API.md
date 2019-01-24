@@ -42,7 +42,7 @@
     </tr>
 
     <tr>
-        <td>cancelled_at<br>**READ-ONLY**</td>
+        <td>cancelled_at<p><em>READ-ONLY</em></p></td>
         <td>
             <pre>"cancelled_at": null</pre>
             <p>The date and time ( ISO 8601 format) when the order was canceled.</p>
@@ -101,11 +101,6 @@
              </pre>
             <p>Information about the customer. This value might be null.</p>
         </td>
-    </tr>
-
-    <tr>
-        <td>...</td>
-        <td>...</td>
     </tr>
 
     </tbody>
