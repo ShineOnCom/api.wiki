@@ -25,6 +25,7 @@
             <p> The mailing address associated with the payment method.</p>
         </td>
     </tr>
+    
     <tr>
         <td>cancel_reason</td>
         <td>
@@ -34,10 +35,10 @@
     </tr>
 
     <tr>
-        <td>currency</td>
+        <td>cancel_reason</td>
         <td>
-            <pre>"currency": "USD"</pre>
-            <p>The three-letter code (ISO 4217 format) for the shop currency.</p>
+            <pre>"cancel_reason": "customer"</pre>
+            <p>The reason why the order was canceled.</p>
         </td>
     </tr>
 
