@@ -8,41 +8,25 @@
 
 | Property | Description |
 | --- | --- |
-| billing_address  | ```"billing_address": {
-
+| billing_address  | `"billing_address": {
     "address1": "2259 Park Ct",
-
     "address2": "Apartment 5",
-
     "city": "Drayton Valley",
-
     "company": null,
-
     "country": "Canada",
-
     "first_name": "Christopher",
-
     "last_name": "Gorski",
-
     "phone": "(555)555-5555",
-
     "province": "Alberta",
-
     "zip": "T0E 0M0",
-
     "name": "Christopher Gorski",
-
     "province_code": "AB",
-
     "country_code": "CA",
-
     "latitude": "45.41634",
-
     "longitude": "-75.6868"
+}`
 
-}
-```
-                     The mailing address associated with the payment method. This address is an optional field that won't be available on orders that do not require a payment method. It has the following properties:
+The mailing address associated with the payment method. This address is an optional field that won't be available on orders that do not require a payment method. It has the following properties:
                      
                      address1: The street address of the billing address.
                      address2: An optional additional field for the street address of the billing address.
