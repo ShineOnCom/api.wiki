@@ -41,27 +41,5 @@
         </td>
     </tr>
 
-
-    <tr>
-        <td>customer</td>
-        <td>
-            <pre>
-                "customer": {
-                   "id": 207119551,
-                   "email": "bob.norman@hostmail.com",
-                   "last_order_id": 450789469,
-                   "first_name": "Bob",
-                   "last_name": "Norman",
-                   "phone": "+13125551212",
-                   "accepts_marketing": false,
-                   "note": null,
-                   "created_at": "2012-03-13T16:09:55-04:00",
-                   "updated_at": "2012-03-13T16:09:55-04:00",
-                 }
-             </pre>
-            <p>Information about the customer. This value might be null.</p>
-        </td>
-    </tr>
-
     </tbody>
 </table>
