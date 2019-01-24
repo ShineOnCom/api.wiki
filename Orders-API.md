@@ -1,4 +1,4 @@
-## 
+## On this page
 
 * [**Order properties**](#order-properties)
 * [**Erros**](#errors)
@@ -6,6 +6,7 @@
 
 ### Order properties
 
+| Property | Description |
 | --- | --- |
 | billing_address  | "billing_address": {
                        "address1": "2259 Park Ct",
