@@ -8,23 +8,7 @@
 
 | Property | Description |
 | --- | --- |
-| billing_address  | "billing_address": {<br>
-                       "address1": "2259 Park Ct",<br>
-                       "address2": "Apartment 5",<br>
-                       "city": "Drayton Valley",<br>
-                       "company": null,<br>
-                       "country": "Canada",<br>
-                       "first_name": "Christopher",<br>
-                       "last_name": "Gorski",<br>
-                       "phone": "(555)555-5555",<br>
-                       "province": "Alberta",<br>
-                       "zip": "T0E 0M0",<br>
-                       "name": "Christopher Gorski",<br>
-                       "province_code": "AB",<br>
-                       "country_code": "CA",<br>
-                       "latitude": "45.41634",<br>
-                       "longitude": "-75.6868"<br>
-                     }<br>
+| billing_address  | "billing_address": {<br>"address1": "2259 Park Ct",<br>"address2": "Apartment 5",<br>"city": "Drayton Valley",<br>"company": null,<br>"country": "Canada",<br>"first_name": "Christopher",<br>"last_name": "Gorski",<br>"phone": "(555)555-5555",<br>"province": "Alberta",<br>"zip": "T0E 0M0",<br>"name": "Christopher Gorski",<br>"province_code": "AB",<br>"country_code": "CA",<br>"latitude": "45.41634",<br>"longitude": "-75.6868"<br>}<br>
                      The mailing address associated with the payment method. This address is an optional field that won't be available on orders that do not require a payment method. It has the following properties:
                      
                      address1: The street address of the billing address.
