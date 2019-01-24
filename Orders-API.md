@@ -7,10 +7,10 @@
 ### Order properties
 
 <table>
-  <tbody>
+    <tbody>
     <tr>
-      <td>billing_address</td>
-      <td>
+        <td>billing_address</td>
+        <td>
 <pre>
 "billing_address": {
     "address1": "2259 Park Ct",
@@ -30,8 +30,8 @@
     "longitude": "-75.6868"
 }
 </pre>
-<p> The mailing address associated with the payment method.</p>
-      </td>
+            <p> The mailing address associated with the payment method.</p>
+        </td>
     </tr>
     <tr>
         <td>cancel_reason</td>
@@ -39,8 +39,8 @@
             <pre>"cancel_reason": "customer"</pre>
             <p>The reason why the order was canceled.</p>
         </td>
-    </tr> 
-     
+    </tr>
+
     <tr>
         <td>cancelled_at<p><em>READ-ONLY</em></td>
         <td>
@@ -48,7 +48,7 @@
             <p>The date and time ( ISO 8601 format) when the order was canceled.</p>
         </td>
     </tr>
-        
+
     <tr>
         <td>cancelled_at<p><em>READ-ONLY</em></td>
         <td>
@@ -56,15 +56,15 @@
             <p>The date and time ( ISO 8601 format) when the order was canceled.</p>
         </td>
     </tr>
-       
-   <tr>
-       <td>closed_at<p><em>READ-ONLY</em></td>
-       <td>
-           <pre>"closed_at": "2019-01-10T11:00:00-05:00"</pre>
-           <p>The date and time ( ISO 8601 format) when the order was closed.</p>
-       </td>
-   </tr> 
-   
+
+    <tr>
+        <td>closed_at<p><em>READ-ONLY</em></td>
+        <td>
+            <pre>"closed_at": "2019-01-10T11:00:00-05:00"</pre>
+            <p>The date and time ( ISO 8601 format) when the order was closed.</p>
+        </td>
+    </tr>
+
     <tr>
         <td>created_at<p><em>READ-ONLY</em></td>
         <td>
@@ -72,7 +72,7 @@
             <p>The date and time ( ISO 8601 format) when the order was created.</p>
         </td>
     </tr>
-    
+
     <tr>
         <td>currency</td>
         <td>
@@ -80,8 +80,8 @@
             <p>The three-letter code (ISO 4217 format) for the shop currency.</p>
         </td>
     </tr>
-    
-        
+
+
     <tr>
         <td>customer</td>
         <td>
@@ -102,16 +102,13 @@
             <p>Information about the customer. This value might be null.</p>
         </td>
     </tr>
-    
+
     <tr>
         <td>...</td>
-        <td>
-            ...
-        </td>
+        <td>...</td>
     </tr>
-    
-        
-  </tbody>
+
+    </tbody>
 </table>
             
 
