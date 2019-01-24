@@ -2,9 +2,7 @@
     <tbody>
     <tr>
         <td>billing_address</td>
-        <td>
-            The mailing address associated with the payment method.
-        </td>
+        <td>The mailing address associated with the payment method.</td>
     </tr>
 
     <tr>
