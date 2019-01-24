@@ -42,7 +42,7 @@
     </tr>
 
     <tr>
-        <td>cancelled_at<p><em>READ-ONLY</em></td>
+        <td>cancelled_at<p><em>READ-ONLY</em></p></td>
         <td>
             <pre>"cancelled_at": null</pre>
             <p>The date and time ( ISO 8601 format) when the order was canceled.</p>
@@ -50,7 +50,7 @@
     </tr>
 
     <tr>
-        <td>cancelled_at<p><em>READ-ONLY</em></td>
+        <td>cancelled_at<p><em>READ-ONLY</em></p></td>
         <td>
             <pre>"cancelled_at": null</pre>
             <p>The date and time ( ISO 8601 format) when the order was canceled.</p>
@@ -58,7 +58,7 @@
     </tr>
 
     <tr>
-        <td>closed_at<p><em>READ-ONLY</em></td>
+        <td>closed_at<p><em>READ-ONLY</em></p></td>
         <td>
             <pre>"closed_at": "2019-01-10T11:00:00-05:00"</pre>
             <p>The date and time ( ISO 8601 format) when the order was closed.</p>
@@ -66,7 +66,7 @@
     </tr>
 
     <tr>
-        <td>created_at<p><em>READ-ONLY</em></td>
+        <td>created_at<p><em>READ-ONLY</em></p></td>
         <td>
             <pre>"created_at": "2019-01-10T11:00:00-05:00"</pre>
             <p>The date and time ( ISO 8601 format) when the order was created.</p>
