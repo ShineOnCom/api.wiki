@@ -5,7 +5,7 @@ Retrieves a list of orders.
 Examples:
 1. [Get all orders](#example-1---retrieve-all-orders)
 2. [Get Orders with specified IDs](#example-2---get-orders-with-ids)
-3. [Get orders created at after specified date](#example-3---get-orders-with-min-created_at_min)
+3. [Get orders created after specified date](#example-3---get-orders-with-min-created_at_min)
 4. [Get orders with invalid date format](#example-4---get-orders-with-invalid-created_at_min)
 
 Optional query parameters list:
