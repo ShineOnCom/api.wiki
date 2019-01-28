@@ -2,7 +2,9 @@
 
 Cancel an order
 
-**GET /v1/orders/20018/cancel**
+Example:
+
+**POST /v1/orders/20018/cancel**
 
 Response:
 ```
