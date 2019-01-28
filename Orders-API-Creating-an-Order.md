@@ -5,7 +5,7 @@
 * [**Request Body**](#request-body)
 * [**Validation Errors**](#validation-errors)
 * [**Examples**](#examples)
-* * [**Minimal request**](#minimal-order-request-body)
+    * [**Minimal request**](#minimal-order-request-body)
 
 ### Request body
 
