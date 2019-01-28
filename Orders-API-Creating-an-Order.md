@@ -1,6 +1,6 @@
 ### POST /v1/orders
 
-**POST /v1/orders** - Creates an order
+Creates an order
 
 * [**Request Body**](#request-body)
 * [**Validation Errors**](#validation-errors)
@@ -49,6 +49,9 @@ Possible Validation errors when creating an order:
 
 ### Examples
 
+* [**Minimal request**](#minimal-order-request-body)
+* [**Complete request**](#complete-order-request-body)
+    
 #### Minimal Order Request body:
 
 Request body:
