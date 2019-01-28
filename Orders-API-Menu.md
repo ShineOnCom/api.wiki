@@ -1,3 +1,0 @@
-* Endpoints
-* Order Properties
-* Examples
