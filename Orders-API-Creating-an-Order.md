@@ -116,6 +116,7 @@ Response:
         "quantity": 1,
         "price": "39.95",
         "sku": "SO-20021",
+        "print_url": "http://lorempixel.com/100/100/",
         "variant_title": "Stainless Pendant & Necklace",
         "product_id": "000021548171607",
         "name": "Biker Heart Pendant Necklace",
@@ -339,15 +340,8 @@ Response:
                 "variant_title": "Stainless Pendant & Necklace",
                 "product_id": "000021548171607",
                 "name": "Biker Heart Pendant Necklace",
+                "print_url": "http://lorempixel.com/100/100/",
                 "properties": [
-                    {
-                        "name": "Upload",
-                        "value": "http://lorempixel.com/100/100/"
-                    },
-                    {
-                        "name": "_UploadData",
-                        "value": "x:69,y:0,w:513,h:519,r:0,ar:0.9875"
-                    },
                     {
                         "name": "Engraving Line 1",
                         "value": "Love you always"
