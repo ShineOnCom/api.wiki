@@ -1,11 +1,9 @@
-### POST /v1/orders
-
 **POST /v1/orders** - Creates an order
 
 * [**Validation Errors**](#validation-errors)
 * [**Examples**](#examples)
 
-###Validation Errors
+### Validation Errors
 
 Possible Validation errors when creating an order:
 
@@ -17,7 +15,7 @@ Possible Validation errors when creating an order:
 - Return a 422 Unprocessable entity if either Print SKU or Print URL are missing altogether.
 - Return a 406 if the address is malformed.
 
-###Examples
+### Examples
 
 Minimal Order Request body:
 ```
