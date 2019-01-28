@@ -36,16 +36,17 @@ The `shipping_address` must have:
 Possible Validation errors when creating an order:
 
 - Return a 422 if the body structure is invalid. There should be an "order" wrapper with nested props like "line_items", "shipping_address",...
-- Return a 422 if there's no `store_order_id` or `source_id` properties no the order
-- Return a 422 if there's no `store_line_item_id` on each line_item
-- Return a 422 if there's no `quantity` on each line_item
-- Return a 406 if the order already exists for this user
-- Return a 406 if the `shipment_notification_url` is missing or invalid
-- Return a 406 if the Print SKU is missing
+- Return a 422 if there's no `store_order_id` or `source_id` properties no the order.
+- Return a 422 if there's no `store_line_item_id` on each line_item.
+- Return a 422 if there's no `quantity` on each line_item.
+- Return a 406 if the order already exists for this user.
+- Return a 406 if the `shipment_notification_url` is missing or invalid.
+- Return a 406 if the Print SKU is missing.
 - Return a 404 if the Print SKU is not found.
 - Return a 406 if the Print URL is missing and the sku requires one
 - Return a 422 Unprocessable entity if either Print SKU or Print URL are missing altogether.
 - Return a 406 if the address is malformed.
+- Return a 500 if an unhandle exception was thrown.
 
 ### Examples
 
