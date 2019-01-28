@@ -66,7 +66,8 @@ Request body:
         {
           "store_line_item_id": 111222333,	
           "sku": "SO-20021",
-          "quantity": 1
+          "quantity": 1,
+          "print_url": "http://lorempixel.com/100/100/"
         }
       ],
       "shipping_address": {
@@ -212,15 +213,8 @@ Request body:
         "title": "Personalized Heart Pendant",
         "price": "64.95",
         "name": "Personalized Heart Pendant - Luxury Necklace (Gold) / Yes",
+        "print_url": "http://lorempixel.com/100/100/",
         "properties": [
-          {
-            "name": "Upload",
-            "value": "http://lorempixel.com/100/100/"
-          },
-          {
-            "name": "_UploadData",
-            "value": "x:69,y:0,w:513,h:519,r:0,ar:0.9875"
-          },
           {
             "name": "Engraving Line 1",
             "value": "Love you always"
