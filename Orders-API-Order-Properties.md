@@ -137,9 +137,7 @@
             <p><em>read-only</em></p>
         </td>
         <td>
-            <pre>
-                "landing_site": "http://www.example.com?source=abc"
-            </pre>
+            <pre>"landing_site": "http://www.example.com?source=abc"</pre>
             <p>The URL for the page where the buyer landed when they entered the shop.</p>
         </td>
     </tr>
