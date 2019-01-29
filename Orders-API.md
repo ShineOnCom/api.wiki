@@ -11,3 +11,5 @@
     * [**POST /v1/orders/{order_id}/cancel** - Cancel an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Cancel-an-Order)
     
     * [**POST /v1/orders** - Creating an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Creating-an-Order)
+
+* [**Shipment Notification**](https://github.com/ShineOnCom/api/wiki/Orders-API-Shipment-Notification)
