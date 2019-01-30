@@ -32,7 +32,7 @@
         <td>
 <pre>
 "artwork": {
-    "mask_src_url": "",
+    "mask_src_url": "https://s3.eu-west-3.amazonaws.com/shineon-cdn-public/fulfillment/product_templates/1/prepress_src/4.png",
     "optimized_height": 960,
     "optimized_width": 960,
     "upload_min_height": "2000",
