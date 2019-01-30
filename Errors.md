@@ -1,4 +1,4 @@
-All errors will return a status code greather than or equal to 400.
+All errors will return a status code greater than or equal to 400.
 
 The body of the response will have an key "error" with a string as a value.
 
