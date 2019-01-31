@@ -22,6 +22,9 @@ Each `line_item` must have:
 - a `store_line_item_id` - a line item ID, unique for this store
 - a `sku` - valid ShineOn SKU that belongs to the auth user. example: "SO-20021"
 - a `quantity`
+- if the sku has personalized engraving it will require a properties object with the keys: "Engraving Line 1", "Engraving Line 2"... You can send has many lines as the sku allows.
+- if the sku requires artwork it will require a "print_url" property directly on the line_item or in the line_item properties object
+- if the sku is a ring it will require a property  with the key "Size (US)" and an integer value.     
 
 The `shipping_address` must have:
 - a `name` 
@@ -59,15 +62,14 @@ Request body:
 ```
 {
   "order": {
-      "source_id": 1548675201,
+      "source_id": 1548951379,
       "email": "bob.norman@hostmail.com",
       "shipment_notification_url": "http://url.com/notification",
       "line_items": [
         {
-          "store_line_item_id": 111222333,	
-          "sku": "SO-20021",
-          "quantity": 1,
-          "print_url": "http://lorempixel.com/100/100/"
+          "store_line_item_id": 1548951379,	
+          "sku": "SO-20033",
+          "quantity": 1
         }
       ],
       "shipping_address": {
@@ -82,92 +84,86 @@ Request body:
 ```
 
 Response:
-```
+```json
 {
-  "order": {
-    "id": 20028,
-    "status": "on_hold",
-    "customer_id": null,
-    "source_id": "1548675005",
-    "source_url": null,
-    "source_name": null,
-    "source_po_number": null,
-    "packing_slip_url": null,
-    "shipment_notification_url": null,
-    "email": "bob.norman.1548675005@hostmail.com",
-    "note": null,
-    "test": true,
-    "total_price": "39.95",
-    "subtotal_price": "39.95",
-    "total_weight": 28,
-    "total_tax": "0.00",
-    "name": "SHINE-30028",
-    "phone": null,
-    "created_at": "2019-01-28T11:30:05+00:00",
-    "updated_at": "2019-01-28T11:30:05+00:00",
-    "cancelled_at": null,
-    "cancel_reason": null,
-    "line_items": [
-      {
-        "id": 20029,
-        "store_line_item_id": "1548675005",
-        "variant_id": "000021548171607",
-        "title": "Biker Heart Pendant Necklace",
-        "quantity": 1,
-        "price": "39.95",
-        "sku": "SO-20021",
-        "print_url": "http://lorempixel.com/100/100/",
-        "variant_title": "Stainless Pendant & Necklace",
-        "product_id": "000021548171607",
-        "name": "Biker Heart Pendant Necklace",
-        "properties": [],
-        "grams": 28,
-        "fulfillment_id": null
-      }
-    ],
-    "billing_address": {
-      "first_name": "Bob",
-      "address1": "Chestnut Street 92",
-      "phone": null,
-      "city": "Louisville",
-      "zip": "40202",
-      "province": null,
-      "country": null,
-      "last_name": "Norman",
-      "address2": null,
-      "company": null,
-      "name": "Bob Norman",
-      "country_code": "US",
-      "province_code": null
-    },
-    "shipping_address": {
-      "first_name": "Bob",
-      "address1": "Chestnut Street 92",
-      "phone": null,
-      "city": "Louisville",
-      "zip": "40202",
-      "province": null,
-      "country": null,
-      "last_name": "Norman",
-      "address2": null,
-      "company": null,
-      "name": "Bob Norman",
-      "country_code": "US",
-      "province_code": null
-    },
-    "fulfillments": []
-  }
+    "order": {
+        "id": 20075,
+        "status": "on_hold",
+        "store_customer_id": null,
+        "store_order_id": "1548948755",
+        "source_id": "1548948755",
+        "source_url": null,
+        "source_name": null,
+        "source_po_number": null,
+        "packing_slip_url": null,
+        "shipment_notification_url": "http://url.com/notification",
+        "email": "bob.norman@hostmail.com",
+        "note": null,
+        "test": true,
+        "currency": null,
+        "total_price": "39.95",
+        "subtotal_price": "39.95",
+        "total_weight": 28,
+        "total_tax": "0.00",
+        "name": "SHINE-30075",
+        "phone": null,
+        "created_at": "2019-01-31T15:32:35+00:00",
+        "updated_at": "2019-01-31T15:32:35+00:00",
+        "cancelled_at": null,
+        "cancel_reason": null,
+        "line_items": [
+            {
+                "id": 20101,
+                "store_line_item_id": "1548948755",
+                "sku": "SO-20021",
+                "title": "Stainless Pendant & Necklace",
+                "quantity": 1,
+                "price": "39.95",
+                "grams": 28,
+                "properties": []
+            }
+        ],
+        "billing_address": {
+            "first_name": "Bob",
+            "address1": "Chestnut Street 92",
+            "phone": null,
+            "city": "Louisville",
+            "zip": "40202",
+            "province": null,
+            "country": null,
+            "last_name": "Norman",
+            "address2": null,
+            "company": null,
+            "name": "Bob Norman",
+            "country_code": "US",
+            "province_code": null
+        },
+        "shipping_address": {
+            "first_name": "Bob",
+            "address1": "Chestnut Street 92",
+            "phone": null,
+            "city": "Louisville",
+            "zip": "40202",
+            "province": null,
+            "country": null,
+            "last_name": "Norman",
+            "address2": null,
+            "company": null,
+            "name": "Bob Norman",
+            "country_code": "US",
+            "province_code": null
+        },
+        "fulfillments": []
+    }
 }
 ```
-
-
 #### Complete Order Request body:
 
 Request body:
-```
+```json
 {
   "order": {
-    "source_id": 1548689011,
+    "source_id": 1548951549,
     "shipment_notification_url": "http://someurl.com/notification",
     "source_name": "YHMC-5044-01",
     "source_url": "http://sourceurl.com",
@@ -208,23 +204,17 @@ Request body:
     "total_tip_received": "0.0",
     "line_items": [
       {
-        "store_line_item_id": 1548689011,
-        "sku": "SO-20021",
+        "store_line_item_id": 1548951549,
+        "sku": "{{existing_sku_bu_engraved}}",
         "quantity": 1,
         "title": "Personalized Heart Pendant",
         "price": "64.95",
         "name": "Personalized Heart Pendant - Luxury Necklace (Gold) / Yes",
-        "print_url": "http://lorempixel.com/100/100/",
-        "properties": [
-          {
-            "name": "Engraving Line 1",
-            "value": "Love you always"
-          },
-          {
-            "name": "Engraving Line 2",
-            "value": "Bob"
-          }
-        ],
+        "properties": {
+        	"print_url": "http://lorempixel.com/100/100/",
+            "Engraving Line 1": "Love you always",
+			"Engraving Line 2": "Bob"
+        },
         "grams": 454,
         "total_discount": "0.00",
         "fulfillment_status": null,
@@ -298,23 +288,24 @@ Request body:
       "tags": ""
     }
   }
-}   
+} 
 ```
-
 Response:
-```
+```json
 {
     "order": {
-        "id": 20036,
-        "status": "on_hold",
-        "customer_id": 4294967295,
-        "source_id": "1548688440",
+        "id": 20079,
+        "status": "awaiting_payment",
+        "on_hold_reason": null,
+        "store_customer_id": 4294967295,
+        "store_order_id": "1548951549",
+        "source_id": "1548951549",
         "source_url": "http://sourceurl.com",
         "source_name": "YHMC-5044-01",
         "source_po_number": 999555,
         "packing_slip_url": "http://packingslipurl.com",
         "shipment_notification_url": "http://someurl.com/notification",
-        "email": "bob.norman@hostmail.com",
+        "email": "bob.norman.1548951549@hostmail.com",
         "note": "note on order",
         "test": true,
         "currency": "USD",
@@ -322,37 +313,26 @@ Response:
         "subtotal_price": "64.95",
         "total_weight": 453,
         "total_tax": "0.00",
-        "name": "SHINE-30036",
+        "name": "SHINE-30079",
         "phone": "+12767919935",
-        "created_at": "2019-01-28T15:14:00+00:00",
-        "updated_at": "2019-01-28T15:14:00+00:00",
+        "created_at": "2019-01-31T16:19:10+00:00",
+        "updated_at": "2019-01-31T16:19:10+00:00",
         "cancelled_at": null,
         "cancel_reason": null,
         "line_items": [
             {
-                "id": 20036,
-                "store_line_item_id": "1548688440",
-                "variant_id": "000021548171607",
-                "title": "Biker Heart Pendant Necklace",
+                "id": 20108,
+                "store_line_item_id": "1548951549",
+                "sku": "SO-20033",
+                "title": "Military Chain (Silver) / No",
                 "quantity": 1,
                 "price": "39.95",
-                "sku": "SO-20021",
-                "variant_title": "Stainless Pendant & Necklace",
-                "product_id": "000021548171607",
-                "name": "Biker Heart Pendant Necklace",
-                "print_url": "http://lorempixel.com/100/100/",
-                "properties": [
-                    {
-                        "name": "Engraving Line 1",
-                        "value": "Love you always"
-                    },
-                    {
-                        "name": "Engraving Line 2",
-                        "value": "Bob"
-                    }
-                ],
                 "grams": 28,
-                "fulfillment_id": null
+                "properties": {
+                    "print_url": "http://lorempixel.com/100/100/",
+                    "Engraving Line 1": "Love you always",
+                    "Engraving Line 2": "Bob"
+                }
             }
         ],
         "billing_address": {
