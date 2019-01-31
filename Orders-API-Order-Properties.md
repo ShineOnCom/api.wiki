@@ -150,28 +150,22 @@
 <pre>
 "line_items": [
     {
-        "id": 20052,
-        "store_line_item_id": "103154",
-        "variant_id": "000021548171607",
-        "title": "Biker Heart Pendant Necklace",
-        "quantity": 1,
-        "price": "39.95",
-        "sku": "SO-20021",
-        "variant_title": "Stainless Pendant & Necklace",
-        "product_id": "000021548171607",
-        "name": "Biker Heart Pendant Necklace",
-        "properties": [
-            {
-                "name": "Preview",
-                "value": "http://all-things-sloth.com/wp-content/uploads/2017/04/Smart-pal-frog-250x300.jpg"
-            }
-        ],
-        "grams": 28,
-        "fulfillment_id": null
+      "id": 20099,
+      "store_line_item_id": "103154",
+      "sku": "SO-20034",
+      "title": "Military Chain (Silver) / Yes",
+      "quantity": 1,
+      "price": "54.95",
+      "grams": 28,
+      "properties": {
+        "print_url": "http://all-things-sloth.com/wp-content/uploads/2017/04/Smart-pal-frog-250x300.jpg",
+        "Engraving Line 1": "Test line 1",
+        "Engraving Line 2": "Test line 2"
+      }
     }
 ]
 </pre>
-            <p>The URL for the page where the buyer landed when they entered the shop.</p>
+            <p>See [Line Item Properties](https://github.com/ShineOnCom/api/wiki/Orders-API-Line-Item-Properties) for more details.</p> 
         </td>
     </tr>
     <tr>
