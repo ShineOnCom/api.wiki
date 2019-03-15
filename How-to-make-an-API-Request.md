@@ -18,3 +18,7 @@ On each request you must set the `Authorization` key with the value:
 Example:
 
 "Bearer eyJ0eXAiOiJKV1QiLCJ" ...
+
+### API Base URL
+
+[https://api.shineon.com/v1/](https://api.shineon.com/v1/)
