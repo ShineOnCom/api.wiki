@@ -21,4 +21,4 @@ Example:
 
 ### API Base URL
 
-[https://api.shineon.com/v1/](https://api.shineon.com/v1/)
+[https://api.shineon.com](https://api.shineon.com)
