@@ -11,10 +11,10 @@ On this page you can copy your access token.
 You can also revoke the current token and generate a new one.
 
 ### API Headers
-On each request you must add the following key/value:
+On each request you must set the `Authorization` key with the value:
 
-"Authorization: Bearer `your_access_token`"
+"Bearer `your_access_token`"
 
 Example:
 
-"Authorization: Bearer eyJ0eXAiOiJKV1QiLCJ" ...
+"Bearer eyJ0eXAiOiJKV1QiLCJ" ...
