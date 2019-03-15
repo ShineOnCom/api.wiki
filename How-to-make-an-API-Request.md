@@ -22,3 +22,8 @@ Example:
 ### API Base URL
 
 [https://api.shineon.com](https://api.shineon.com)
+
+### Test Endpoint
+You can call this endpoint to check if everything is working:
+
+[https://api.shineon.com/v1/whoami](https://api.shineon.com/v1/whoami)
