@@ -1,4 +1,4 @@
-# Renders API
+# Orders API / Renders API
 
 > The following section discusses acceptance criteria for sending SVG artwork to our Renders API
 
