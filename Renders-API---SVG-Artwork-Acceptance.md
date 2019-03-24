@@ -83,6 +83,8 @@ The solution to this problem is directing your sellers / designers to first conv
 
 ![My Fantastic Artwork Example (using PATH)](https://s3.amazonaws.com/shineon-cdn-public/my-fantastic-artwork-example-using-path.svg)
 
+> We can observe that Illustrator converted our XML's elements with font specification to a list of `path` elements. SVGs created this way are highly desirable for automating renders and converting to other machine formats.
+
 ## Optimal Seller User Experience
 
 > There are a variety of ways we can work around these caveats and still provide a friendly user experience to the end user consuming the renders.
