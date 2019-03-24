@@ -31,13 +31,13 @@ SVG, being a versatile format, supports specification of textual content and add
 
 ### Caveats of font-specification using CSS in SVG (continued)
 
-You have noticed in the XML for this SVG file, we specify a font called `BacktoBlackDemo`, if your computer does not have this font. The `My Fantastic Artwork Example` image probably is using some boring system default font your computer chose because don't have the fantastic `BacktoBlackDemo` font. 😢 
+Hopefully, you already have noticed in the XML for this SVG file, we specify a font called `BacktoBlackDemo`. If your computer does not have this font, the `My Fantastic Artwork Example` image probably is using some boring system default font your computer chose because don't have the fantastic `BacktoBlackDemo` font. 😢 
 
 The reason why this use case is not desirable, is because when our servers generate your renders, they may not have the font you specified. As it's not possible for our servers to have every single font in existence, we aren't able to predictably generate renders that look correct.
 
 ### SVG artwork using `PATH` (most desirable)
 
-The solution to this problem is directing your sellers / designers to first convert (export as) their SVG to PATH using Adobe Illustrator's `Convert to Outlines` option. This only takes a few seconds you'll be left with and SVG that is highly compatible with any machine that accepts the format to some degree.
+The solution to this problem is directing your sellers / designers to first convert (export as) their SVG to PATH using Adobe Illustrator's `Convert to Outlines` option. This will only take your designers a few seconds!
 
 ### The same example above "Converted to Outlines" (PATH) XML and preview.
 
