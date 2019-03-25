@@ -100,4 +100,4 @@ The solution to this problem is directing your sellers / designers to first conv
     - You could also get fancy and detect it with javascript.
 - Once you determine the SVG using a `font-family` attribute ...
     - Invoke a call out / pop-up, "We noticed your SVG uses CSS to specify a font, please first convert to outlines using Adobe Illustrator, see our guide here (link to your help)"
-- [Here An example guide on converting to outlines using Illustrator.](http://help.shineon.com/engraved-design-products-how-to/how-do-i-support-custom-fonts) Please help yourself and copy or make something better 😄 
+- [Here is our guide on "Converting to Outlines with Illustrator"](http://help.shineon.com/engraved-design-products-how-to/how-do-i-support-custom-fonts) We recommended copying this guide or making something similar for your sellers. 😄 
