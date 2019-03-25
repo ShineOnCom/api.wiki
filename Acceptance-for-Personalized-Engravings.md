@@ -9,7 +9,7 @@ Personalized engravings are our most popular up sell, and we highly recommend le
 1. Use the corresponding engraving SKU listed in your SKUs dashboard. <sup>1</sup>
 2. Add `properties` in your order's `line_items` array. <sup>2</sup>
     - Minimal: `engraving_line_1`
-    - Complete: `engraving_line_1`, `Engraving_line22`, and `engraving_font` props
+    - Complete: `engraving_line_1`, `engraving_line_2`, and `engraving_font` props
 3. The default font is `Tangerine`, if you use something else, please supply the font to the ShineOn team.
 
 ### SKUs Dashboard <sup>1</sup>
