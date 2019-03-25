@@ -8,8 +8,8 @@ Personalized engravings are our most popular up sell, and we highly recommend le
 
 1. Use the corresponding engraving SKU listed in your SKUs dashboard. <sup>1</sup>
 2. Add `properties` in your order's `line_items` array. <sup>2</sup>
-    - Minimal: `engraving_line_1`
-    - Complete: `engraving_line_1`, `engraving_line_2`, and `engraving_font` props
+    - Minimal: `Engraving Line 1`
+    - Complete: `Engraving Line 1`, `Engraving Line 2`, and `Engraving Font` props
 3. The default font is `Tangerine`, if you use something else, please supply the font to the ShineOn team.
 
 ### SKUs Dashboard <sup>1</sup>
@@ -35,9 +35,9 @@ e.g.
           "name": "Personalized Circle Pendant - Luxury Necklace (Stainless) / Yes",
           "properties": {
             "print_url": "http://lorempixel.com/100/100/",
-            "engraving_line_1": "Love you always",
-	    "engraving_line_2": "Bob",
-            "engraving_font": "Tangerine"
+            "Engraving Line 1": "Love you always",
+	    "Engraving Line 2": "Bob",
+            "Engraving Font": "Tangerine"
           },
         }
       ],
