@@ -48,4 +48,4 @@ e.g.
 
 ## Checklist for OrderDesk Partners
 
-If you're sending orders to ShineOn through OrderDesk. In addition to `print_sku` and `print_url` variations you add for ShineOn products, you may add `engraving_line_1`, `engraving_line_2` and `engraving_font`. 
+If you're sending orders to ShineOn through OrderDesk. In addition to `print_sku` and `print_url` variations you add for ShineOn products, you may add `Engraving Line 1`, `Engraving Line 2` and `Engraving Font`. 
