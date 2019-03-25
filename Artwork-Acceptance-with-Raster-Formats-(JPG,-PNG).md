@@ -1,6 +1,6 @@
 # Orders API / Renders API
 
-> The following section discusses acceptance criteria for sending raster artwork to our Orders & Renders API
+> The following section discusses acceptance criteria for sending raster artwork to our Orders & Renders API. For information on SVG, [go here](https://github.com/ShineOnCom/api/wiki/Artwork-Acceptance-with-SVG-Format).
 
 ## A little knowledge on raster formats.
 
