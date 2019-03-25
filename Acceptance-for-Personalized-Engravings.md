@@ -1,0 +1,47 @@
+Orders API - Personalized Engravings
+
+> The following section discusses acceptance criteria of buyer personalized engravings with our Orders API.
+
+Personalized engravings are our most popular up sell, and we highly recommend leveraging this offering within your own integration as it's only a couple extra steps.
+
+## Checklist
+
+1. Use the corresponding engraving SKU listed in your SKUs dashboard. <sup>1</sup>
+2. Add `properties` in your order's `line_items` array. <sup>2</sup>
+    - Minimal: `Engraving Line 1`
+    - Complete: `Engraving Line 1`, `Engraving Line 2`, and `Engraving Font` props
+3. The default font is `Tangerine`, if you use something else, please supply the font to the ShineOn team.
+
+### SKUs Dashboard <sup>1</sup>
+
+> Use the corresponding SKU with personalized engraving or your engraving content will be ignored.
+
+![API Partners Admin - SKUs Dashboard - Engraving](https://s3.amazonaws.com/shineon-cdn-public/api-partners-skus-dashboard-engraving.png)
+
+### Sample request <sup>2</sup>
+
+e.g.
+
+```
+{
+  "order": {
+      "source_id": 123456789,
+      ...
+      "line_items": [
+        {
+          "store_line_item_id": 1234,	
+          "sku": "SO-5678",
+          "quantity": 1,
+          "name": "Personalized Heart Pendant - Luxury Necklace (Gold) / Yes",
+          "properties": {
+            "print_url": "http://lorempixel.com/100/100/",
+            "Engraving Line 1": "Love you always",
+	    "Engraving Line 2": "Bob",
+            "Engraving Font": "Tangerine"
+          },
+        }
+      ],
+      ...
+    }
+}
+```
