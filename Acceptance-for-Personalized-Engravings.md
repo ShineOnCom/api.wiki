@@ -4,6 +4,10 @@ Orders API - Personalized Engravings
 
 Personalized engravings are our most popular up sell, and we highly recommend leveraging this offering within your own integration as it's only a couple extra steps and can mean lots of extra profits for your sellers.
 
+## Font Specification
+
+If you want to use a font other than `Tangerine` (the default) with your personalized engravings please make sure you [contact our api team](mailto:api@shineon.com) so they can take care of arrangements with our production team to have the font available.
+
 ## Checklist for API Partners
 
 1. Use the corresponding engraving SKU listed in your SKUs dashboard. <sup>1</sup>
