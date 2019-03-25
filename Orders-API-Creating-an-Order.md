@@ -212,8 +212,9 @@ Request body:
         "name": "Personalized Heart Pendant - Luxury Necklace (Gold) / Yes",
         "properties": {
         	"print_url": "http://lorempixel.com/100/100/",
-            "Engraving Line 1": "Love you always",
-			"Engraving Line 2": "Bob"
+                "Engraving Line 1": "Love you always",
+		"Engraving Line 2": "Bob",
+                "Engraving Font": "Tangerine"
         },
         "grams": 454,
         "total_discount": "0.00",
@@ -331,7 +332,8 @@ Response:
                 "properties": {
                     "print_url": "http://lorempixel.com/100/100/",
                     "Engraving Line 1": "Love you always",
-                    "Engraving Line 2": "Bob"
+                    "Engraving Line 2": "Bob",
+                    "Engraving Font": "Tangerine"
                 }
             }
         ],
