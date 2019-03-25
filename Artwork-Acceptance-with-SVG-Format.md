@@ -4,7 +4,7 @@
 
 ## A little knowledge on SVG
 
-SVG is a versatile vector based format that allows you to design artwork that can be scaled to any dimension without and quality degradation. This format is extremely desirable for laser engraving and other crafting with machines with impressive precision. 
+SVG is a versatile vector based format that allows you to design artwork that can be scaled to any dimension without and quality degradation. This format is extremely desirable for laser engraving and other crafting with machines that work at high precision. 
 
 From our experience at ShineOn, A common pattern in seller submitted SVG artwork is creating designs with custom textual content as part of the design.
 
