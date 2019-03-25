@@ -35,9 +35,9 @@ e.g.
           "name": "Personalized Circle Pendant - Luxury Necklace (Stainless) / Yes",
           "properties": {
             "print_url": "http://lorempixel.com/100/100/",
-            "Engraving Line 1": "Love you always",
-	    "Engraving Line 2": "Bob",
-            "Engraving Font": "Tangerine"
+            "engraving_line_1": "Love you always",
+	    "engraving_line_2": "Bob",
+            "engraving_font": "Tangerine"
           },
         }
       ],
