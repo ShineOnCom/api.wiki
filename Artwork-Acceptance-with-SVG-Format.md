@@ -39,6 +39,8 @@ The reason why this use case is not desirable, is because when our servers gener
 
 The solution to this problem is directing your sellers / designers to first convert (export as) their SVG to PATH using Adobe Illustrator's `Convert to Outlines` option. This will only take your designers a few seconds!
 
+![Illustrator Convert to Outlines](https://s3.amazonaws.com/shineon-cdn-public/illustrator-convert-to-outlines.png)
+
 ### The same example above "Converted to Outlines" (PATH) XML and preview.
 
 ```
