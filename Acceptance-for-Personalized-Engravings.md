@@ -30,9 +30,9 @@ e.g.
       "line_items": [
         {
           "store_line_item_id": 1234,	
-          "sku": "SO-5678",
+          "sku": "SO-751225",
           "quantity": 1,
-          "name": "Personalized Heart Pendant - Luxury Necklace (Gold) / Yes",
+          "name": "Personalized Circle Pendant - Luxury Necklace (Stainless) / Yes",
           "properties": {
             "print_url": "http://lorempixel.com/100/100/",
             "Engraving Line 1": "Love you always",
