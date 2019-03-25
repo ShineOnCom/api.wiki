@@ -2,9 +2,9 @@ Orders API - Personalized Engravings
 
 > The following section discusses acceptance criteria of buyer personalized engravings with our Orders API.
 
-Personalized engravings are our most popular up sell, and we highly recommend leveraging this offering within your own integration as it's only a couple extra steps.
+Personalized engravings are our most popular up sell, and we highly recommend leveraging this offering within your own integration as it's only a couple extra steps and can mean lots of extra profits for your sellers.
 
-## Checklist
+## Checklist for API Partners
 
 1. Use the corresponding engraving SKU listed in your SKUs dashboard. <sup>1</sup>
 2. Add `properties` in your order's `line_items` array. <sup>2</sup>
@@ -45,3 +45,7 @@ e.g.
     }
 }
 ```
+
+## Checklist for OrderDesk Partners
+
+If you're sending orders to ShineOn through OrderDesk. In addition to `print_sku` and `print_url` variations you add for ShineOn products, you may add `engraving_line_1`, `engraving_line_2` and `engraving_font`. 
