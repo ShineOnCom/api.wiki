@@ -4,7 +4,7 @@ Contact api@shineon.com to get involved.
 
 # API Docs
 
-## [How to make an API Request](https://github.com/ShineOnCom/api/wiki/How-to-make-an-API-Request)
+## [Getting Started](https://github.com/ShineOnCom/api/wiki/How-to-make-an-API-Request)
 > Check the get started docs on how to make an API Request.
 
 ## [Orders API](https://github.com/ShineOnCom/api/wiki/Orders-API)
