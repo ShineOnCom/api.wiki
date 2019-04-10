@@ -33,6 +33,48 @@ The `shipping_address` must have:
 - a `zip`
 - a `country_code`
 
+Specifying the `shipping_method`:
+
+The `shipping_method` can be set has a property on the order.
+
+It's not required and it will default to the 'standard' shipping method applicable for that order.
+
+For example, for an order to USA it will default to `standard-us`.
+
+If there's no `shipping_method` specified for the country's order it will use the `international` shipping method.
+
+The available shipping methods are:
+
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Countries</th>
+            <th>Cost First Unit</th>
+            <th>Cost Subsequent Unit</th>    
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>standard-us</td>
+            <td>US</td>
+            <td>$3.50</td>
+            <td>$2.50</td>
+        </tr>
+        <tr>
+            <td>standard-ca</td>
+            <td>CA</td>
+            <td>$7.00</td>
+            <td>$6.00</td>            
+        </tr>
+        <tr>
+            <td>standard-intl</td>
+            <td>International (all but USA and CA)</td>
+            <td>$10.50</td>
+            <td>$9.50</td> 
+        </tr>
+    </tbody>
+</table>
 
 ### Validation Errors
 
