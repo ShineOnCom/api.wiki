@@ -111,49 +111,44 @@ This option is dependent on lorempixel being up and running and is purely for te
 <tr>
 <th>Scenario</th>
 <th>Response</th>
-<th>Context</th>
+<th>Message</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>Empty file</td>
+<td>422</td>
+<td>Please provide a valid image file that is not empty. <i>Recommendation: check your file</i></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>Cannot download</td>
+<td>422</td>
+<td>We are unable to download the image with the URL you provided (404) <i>Verify your CDN / host allows cross site request (your CORS policy)</i></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>Required Prop Missing</td>
+<td>422</td>
+<td>Provide `attachment`, `src` or `random` in request. <i>Recommendation: check the json in the body of the request.</i></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>Server Failure</td>
+<td>500</td>
+<td>Sorry, a problem occurred. Please contact support.</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>Bad SVG (image embedded)</td>
+<td>422</td>
+<td>SVGs with images embedded are not permitted.</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>Bad SVG XML</td>
+<td>422</td>
+<td>We are unable to render your SVG. <i>Recommendation: verify your SVG is valid XML</i></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
+<td>SVG Service Down</td>
+<td>500</td>
+<td>Service is down, try again later. <i>Recommendation: try again later / contact support</i></td>
 </tr>
 </tbody>
 </table>
