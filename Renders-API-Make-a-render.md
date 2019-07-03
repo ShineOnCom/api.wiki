@@ -1,3 +1,10 @@
+- Providing Artwork
+    - [Using URL](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#post-with-src-prop-the-specifies-attribute)
+    - [Using Base64](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#post-with-attachment-prop-the-specifies-attribute-base64-encode-image-data)
+    - [Using Random (for testing)](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#post-with-random-prop-chooses-are-random-image-from-lorempixelcom)
+- [Example request](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#example-request)
+- [Bad Requests](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#bad-requests)
+
 ### POST `v1/renders/{render_id}/make`
 
 Here are some examples of how you may structure the body of your POST request.
