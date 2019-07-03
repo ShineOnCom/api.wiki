@@ -8,6 +8,8 @@
 - DO NOT include CSS font specifications
 - DO NOT embed images (api requests for renders request will be rejected)
     - Rasters can be [image traced](https://help.shineon.com/portal/kb/articles/how-to-correctly-convert-my-designs-to-svg-format) so your export is all `paths`
+- AS A RULE, if your SVG's render doesn't look right, then neither will your order.
+    - This rule may serve as a warning for your client who are providing artwork.
 
 
 ## A little knowledge on SVG
