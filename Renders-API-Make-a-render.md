@@ -155,7 +155,7 @@ This option is dependent on lorempixel being up and running and is purely for te
 <tr>
 <td>SVG Service Down</td>
 <td>500</td>
-<td>Service is down, try again later. <hr /><i>Recommendation: try again later / contact support</i></td>
+<td>We apologize, our SVG service cannot connect. <hr /><i>Recommendation: try again later / contact support</i></td>
 </tr>
 </tbody>
 </table>
