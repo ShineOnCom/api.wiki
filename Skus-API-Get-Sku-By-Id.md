@@ -1,4 +1,10 @@
-Response: 
+### GET Sku
+
+Retrieves a single sku
+
+**GET /v1/skus/{sku_id}**
+
+### Response: 
 
 ```
 {
