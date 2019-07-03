@@ -43,7 +43,7 @@ This option is dependent on lorempixel being up and running and is purely for te
 
 ### Example Request
 
-> POST `v1/renders/740/make`
+#### POST `v1/renders/740/make`
 
 ```
 {
