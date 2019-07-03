@@ -57,7 +57,17 @@ This option is dependent on lorempixel being up and running and is purely for te
 {
     "render": {
         "id": 740,
-        "make": null,
+        "make": {
+            "src": "https://s3.amazonaws.com/path-to-cdn-file.jpg",
+            "meta": {
+                "bytes": 14734,
+                "mime": "image/jpeg",
+                "microtime": 0.993969202041626,
+                "is_dark": false,
+                "width": 500,
+                "height": 500
+            }
+        },
         "artwork": {
             "mask_src_url": "https://s3.amazonaws.com/path-to-cdn-file.png",
             "optimized_height": 960,
