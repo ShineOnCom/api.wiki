@@ -7,8 +7,8 @@ APIs
 
 Artwork
 
-* [Graphic Jewelry](https://github.com/ShineOnCom/api/wiki/Artwork-Acceptance-with-Raster-Formats-(JPG,-PNG))
-* [Engraved Jewelry](https://github.com/ShineOnCom/api/wiki/Artwork-Acceptance-with-SVG-Format)
+* [Graphic Jewelry (JPG / PNG)](https://github.com/ShineOnCom/api/wiki/Artwork-Acceptance-with-Raster-Formats-(JPG,-PNG))
+* [Engraved Jewelry (SVG)](https://github.com/ShineOnCom/api/wiki/Artwork-Acceptance-with-SVG-Format)
 * [Personalized Engravings](https://github.com/ShineOnCom/api/wiki/Acceptance-for-Personalized-Engravings)
 
 External Links
