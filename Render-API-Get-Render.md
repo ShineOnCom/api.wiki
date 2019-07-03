@@ -1,5 +1,6 @@
 ## GET `v1/renders/740`
 
+```
 {
     "render": {
         "id": 740,
@@ -37,4 +38,4 @@
         "plain_image": false,
         "updated_at": "2019-05-07T18:30:42+00:00"
     }
-}
+}```
