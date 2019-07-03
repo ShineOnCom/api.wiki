@@ -1,4 +1,8 @@
-## GET `v1/renders/740`
+## GET `v1/renders/{render_id}`
+
+### Example
+
+> GET `v1/renders/740`
 
 ```
 {
@@ -6,7 +10,7 @@
         "id": 740,
         "make": null,
         "artwork": {
-            "mask_src_url": "https://s3.amazonaws.com/shineon-cdn-dan-public/fulfillment/product_templates/136/prepress_src/1.png",
+            "mask_src_url": "https://s3.amazonaws.com/path-to-cdn-file.png",
             "optimized_height": 960,
             "optimized_width": 960,
             "upload_min_height": 2000,
@@ -29,8 +33,8 @@
             "offset_y": "344.0000"
         },
         "layers": {
-            "bottom_src": "https://s3.amazonaws.com/shineon-cdn-dan-public/fulfillment/transformations/740/background_src/2.png",
-            "top_src": "https://s3.amazonaws.com/shineon-cdn-dan-public/fulfillment/transformations/740/img_src/2.png",
+            "bottom_src": "https://s3.amazonaws.com/path-to-cdn-file.png",
+            "top_src": "https://s3.amazonaws.com/path-to-cdn-file.png",
             "top_dark_src": null
         },
         "label": "snake-silver-straight-forward-buyer-upload-config-image",
