@@ -10,3 +10,10 @@ Artwork
 * [Graphic Jewelry](https://github.com/ShineOnCom/api/wiki/Artwork-Acceptance-with-Raster-Formats-(JPG,-PNG))
 * [Engraved Jewelry](https://github.com/ShineOnCom/api/wiki/Artwork-Acceptance-with-SVG-Format)
 * [Personalized Engravings](https://github.com/ShineOnCom/api/wiki/Acceptance-for-Personalized-Engravings)
+
+External Links
+
+* [Home Page](https://shineon.com/)
+* [Shopify App](https://fulfillment.shineon.com/)
+* [Product Catalog](https://fulfillment.shineon.com/showcase)
+* [20 Reasons](http://shineonjewelry.pages.ontraport.net/)
