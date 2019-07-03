@@ -1,8 +1,8 @@
-## GET `v1/renders/{render_id}`
+### GET `v1/renders/{render_id}`
 
 ### Example
 
-> GET `v1/renders/740`
+#### GET `v1/renders/740`
 
 ```
 {
