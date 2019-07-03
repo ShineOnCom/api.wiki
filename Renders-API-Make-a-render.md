@@ -123,7 +123,7 @@ This option is dependent on lorempixel being up and running and is purely for te
 <tr>
 <td>Cannot download</td>
 <td>422</td>
-<td>We are unable to download the image with the URL you provided (404) <hr /><i>Verify your CDN / host allows cross site request (your CORS policy)</i></td>
+<td>We are unable to download the image with the URL you provided (404) <hr /><i>Verify your CDN / host allows cross site requests (your CORS policy)</i></td>
 </tr>
 <tr>
 <td>Required Prop Missing</td>
