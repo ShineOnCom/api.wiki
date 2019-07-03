@@ -12,15 +12,11 @@
     <tr>
         <td>id</td>
         <td>
-
-### On GET
-
+<h4>On GET</h4>
 <pre>
 "make": null
 </pre>
-
-### On POST to the `v1/renders/{render_id}/make` endpoint
-
+<h4>On POST to the `v1/renders/{render_id}/make` endpoint</h4>
 <pre>
 "make": {
     "src": "https://s3.amazonaws.com/path-to-cdn-file.jpg",
