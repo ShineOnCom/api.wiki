@@ -2,7 +2,7 @@
 
 * [**Render properties**](https://github.com/ShineOnCom/api/wiki/Renders-API-Render-Properties)
 
-* Renders Endpoints
+* Render Endpoints
     
     * [**GET /v1/renders/{render_id}** - Retrieves a list of render](https://github.com/ShineOnCom/api/wiki/Render-API-Get-Render)
     
