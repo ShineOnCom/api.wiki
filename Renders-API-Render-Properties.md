@@ -30,7 +30,7 @@
     }
 }
 </pre>
-            <p>The the make with this render (if artwork provided to make endpoint)</p>
+            <p>The make with this render (if artwork provided to make endpoint)</p>
         </td>
     </tr>
     <tr>
