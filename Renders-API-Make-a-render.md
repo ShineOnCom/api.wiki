@@ -1,6 +1,6 @@
-## POST `v1/renders/{render_id}/make`
+### POST `v1/renders/{render_id}/make`
 
-### Post with `src` prop the specifies attribute
+#### Post with `src` prop the specifies attribute
 
 ```
 {
@@ -8,7 +8,7 @@
 }
 ```
 
-### Post with `attachment` prop the specifies attribute base64 encode image data.
+#### Post with `attachment` prop the specifies attribute base64 encode image data.
 
 This option is not recommended for larger images, it'll slow down your requests substantially.
 
@@ -18,7 +18,7 @@ This option is not recommended for larger images, it'll slow down your requests 
 }
 ```
 
-### Post with `random` prop chooses are random image from lorempixel.com
+#### Post with `random` prop chooses are random image from lorempixel.com
 
 This option is dependent on lorempixel being up and running and is purely for testing purposes.
 
@@ -28,7 +28,7 @@ This option is dependent on lorempixel being up and running and is purely for te
 }
 ```
 
-### Post with optional properties to override default behavior
+#### Post with optional properties to override default behavior
 
 ```
 {
