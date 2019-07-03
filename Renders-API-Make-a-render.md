@@ -118,17 +118,17 @@ This option is dependent on lorempixel being up and running and is purely for te
 <tr>
 <td>Empty file</td>
 <td>422</td>
-<td>Please provide a valid image file that is not empty. <i>Recommendation: check your file</i></td>
+<td>Please provide a valid image file that is not empty. <hr /><i>Recommendation: check your file</i></td>
 </tr>
 <tr>
 <td>Cannot download</td>
 <td>422</td>
-<td>We are unable to download the image with the URL you provided (404) <i>Verify your CDN / host allows cross site request (your CORS policy)</i></td>
+<td>We are unable to download the image with the URL you provided (404) <hr /><i>Verify your CDN / host allows cross site request (your CORS policy)</i></td>
 </tr>
 <tr>
 <td>Required Prop Missing</td>
 <td>422</td>
-<td>Provide `attachment`, `src` or `random` in request. <i>Recommendation: check the json in the body of the request.</i></td>
+<td>Provide `attachment`, `src` or `random` in request. <hr /><i>Recommendation: check the json in the body of the request.</i></td>
 </tr>
 <tr>
 <td>Server Failure</td>
@@ -143,12 +143,12 @@ This option is dependent on lorempixel being up and running and is purely for te
 <tr>
 <td>Bad SVG XML</td>
 <td>422</td>
-<td>We are unable to render your SVG. <i>Recommendation: verify your SVG is valid XML</i></td>
+<td>We are unable to render your SVG. <hr /><i>Recommendation: verify your SVG is valid XML</i></td>
 </tr>
 <tr>
 <td>SVG Service Down</td>
 <td>500</td>
-<td>Service is down, try again later. <i>Recommendation: try again later / contact support</i></td>
+<td>Service is down, try again later. <hr /><i>Recommendation: try again later / contact support</i></td>
 </tr>
 </tbody>
 </table>
