@@ -12,7 +12,7 @@
 
 > Skus are available in the `Skus` section in your <a href="https://fulfillment.shineon.com/partner">partner account</a>
 
-Skus represent an instance of a product variant in which orders by be fulfilled. The Sku number, prefaced with `SO-` should be referenced on line items in your <a href="https://github.com/ShineOnCom/api/wiki/Orders-API-Creating-an-Order">order create requests</a>.
+Skus represent an instance of a product variant in which orders may be fulfilled. The Sku number, prefaced with `SO-` should be referenced on line items in your <a href="https://github.com/ShineOnCom/api/wiki/Orders-API-Creating-an-Order">order create requests</a>.
 
 ## Skus and Renders
 
