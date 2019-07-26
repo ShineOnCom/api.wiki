@@ -43,38 +43,7 @@ For example, for an order to USA it will default to `standard-us`.
 
 If there's no `shipping_method` specified for the country's order it will use the `international` shipping method.
 
-The available shipping methods are:
-
-<table>
-    <thead>
-        <tr>
-            <th>Key</th>
-            <th>Countries</th>
-            <th>Cost First Unit</th>
-            <th>Cost Subsequent Unit</th>    
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>standard-us</td>
-            <td>US</td>
-            <td>$3.50</td>
-            <td>$2.50</td>
-        </tr>
-        <tr>
-            <td>standard-ca</td>
-            <td>CA</td>
-            <td>$7.00</td>
-            <td>$6.00</td>            
-        </tr>
-        <tr>
-            <td>standard-intl</td>
-            <td>International (all but USA and CA)</td>
-            <td>$10.50</td>
-            <td>$9.50</td> 
-        </tr>
-    </tbody>
-</table>
+Shipping pricing is available in your partner account.
 
 ### Validation Errors
 
