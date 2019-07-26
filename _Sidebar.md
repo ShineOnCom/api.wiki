@@ -1,3 +1,5 @@
+[TOC](https://github.com/ShineOnCom/api/wiki)
+
 APIs
 
 * [Getting Started](https://github.com/ShineOnCom/api/wiki/How-to-make-an-API-Request)
