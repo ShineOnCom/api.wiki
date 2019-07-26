@@ -99,7 +99,15 @@ The solution to this problem is directing your sellers / designers to first conv
 
 > We can observe that Illustrator converted our XML's elements with font specification to a list of `path` elements. SVGs created this way are highly desirable for automating renders and converting to other machine formats.
 
-## Optimal Seller User Experience
+
+## Optimal Seller User Experience (validate with Renders API)
+
+If your app provides an experience where sellers upload artwork and create products, and you're planning on selling our engraving products, then more than likely you're intending on leveraging our [Rendering API](https://github.com/ShineOnCom/api/wiki/Renders-API)</a>. 
+
+As the manufacturer of our own products, you can imagine we're very careful about how we collect artwork. Bad data (and artwork) present a huge burden at scale, so our API will reject renders for SVG graphics that do not fit our acceptance criteria described above.
+
+This also means you can leverage our Renders API to validate your artwork. If you receive a 4xx in your response when [requesting a render](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render). You can review the response code and message and respond accordingly. See our table of potential [bad responses](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#bad-requests).
+## Optimal Seller User Experience (validate yourself)
 
 > There are a variety of ways we can work around these caveats and still provide a friendly user experience to the end user consuming the renders.
 
@@ -107,9 +115,15 @@ The solution to this problem is directing your sellers / designers to first conv
 - After a seller attaches SVG artwork, upload it to your server (preferably asynchronously)
 - On your server, validate the SVG (basic XML validation should do)
 - On your server, detect usage of `font-family` ...
+    - Detection ...
+        - As simple as using a [strpos](https://php.net/manual/en/function.strpos.php) function or equivalent.
+        - Or be fancy and convert the SVG to an object on your server and iterate for the attribute.
+        - You could also get fancy and detect it with javascript.
+    - Handling, if you determine the SVG is using a `font-family` attribute ......
+        - Invoke a call out / pop-up, "We noticed your SVG uses CSS to specify a font, please first convert to outlines using Adobe Illustrator, see our guide here (link to your help)"
+        - [Here is our guide on "Tracing and Converting to Outlines with Illustrator"](https://help.shineon.com/portal/kb/articles/how-to-correctly-convert-my-designs-to-svg-formats) We recommended copying this guide or making something similar for your sellers. 😄 
+- On your server, detect usage of `data:image` ...
     - As simple as using a [strpos](https://php.net/manual/en/function.strpos.php) function or equivalent.
-    - Or be fancy and convert the SVG to an object on your server and iterate for the attribute.
-    - You could also get fancy and detect it with javascript.
-- Once you determine the SVG using a `font-family` attribute ...
-    - Invoke a call out / pop-up, "We noticed your SVG uses CSS to specify a font, please first convert to outlines using Adobe Illustrator, see our guide here (link to your help)"
-- [Here is our guide on "Converting to Outlines with Illustrator"](http://help.shineon.com/engraved-design-products-how-to/how-do-i-support-custom-fonts) We recommended copying this guide or making something similar for your sellers. 😄 
+    - Handling, if you determine the SVG is using an embedded image ...
+        - Invoke a call out / pop-up, "We noticed your SVG uses CSS to specify a font, please first convert to outlines using Adobe Illustrator, see our guide here (link to your help)"
+        - [Here is our guide on "Tracing and Converting to Outlines with Illustrator"](https://help.shineon.com/portal/kb/articles/how-to-correctly-convert-my-designs-to-svg-format) We recommended copying this guide or making something 
