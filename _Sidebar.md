@@ -1,4 +1,4 @@
-[TOC](https://github.com/ShineOnCom/api/wiki)
+[Table of Contents](https://github.com/ShineOnCom/api/wiki)
 
 APIs
 
