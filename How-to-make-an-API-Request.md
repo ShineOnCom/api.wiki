@@ -18,7 +18,7 @@ Example:
 
 ### API Base URL
 
-[https://api.shineon.com/v1](https://api.shineon.com/v1)
+`https://api.shineon.com/v1`
 
 ### Test Endpoint
 You can call this endpoint to check if everything is working:
