@@ -15,6 +15,6 @@ Contact api@shineon.com to get involved.
 
 > The skus API enables partners to get all its available skus.
 
-## Renders API ~ Coming Soon
+## [Renders API](https://github.com/ShineOnCom/api/wiki/Renders-API)
 
 > Generate beautiful jewelry renders for your seller's products on the fly.
