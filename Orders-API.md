@@ -13,3 +13,9 @@
     * [**POST /v1/orders** - Creating an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Creating-an-Order)
 
 * [**Shipment Notification**](https://github.com/ShineOnCom/api/wiki/Orders-API-Shipment-Notification)
+
+## Your Orders
+
+> Orders `hasMany` LineItem(s), and LineItem `hasOne` Sku.
+
+You are able to view and manage your orders in the `Orders` section in your <a href="https://fulfillment.shineon.com/">partner admin</a>.
