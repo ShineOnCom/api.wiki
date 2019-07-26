@@ -107,6 +107,9 @@ If your app provides an experience where sellers upload artwork and create produ
 As the manufacturer of our own products, you can imagine we're very careful about how we collect artwork. Bad data (and artwork) present a huge burden at scale, so our API will reject renders for SVG graphics that do not fit our acceptance criteria described above.
 
 This also means you can leverage our Renders API to validate your artwork. If you receive a 4xx in your response when [requesting a render](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render). You can review the response code and message and respond accordingly. See our table of potential [bad responses](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#bad-requests).
+
+As a rule, if your render looks good, your final product will look good. And on the contrary, if your render doesn't look right, don't expect the final product to look right.
+
 ## Optimal Seller User Experience (validate yourself)
 
 > There are a variety of ways we can work around these caveats and still provide a friendly user experience to the end user consuming the renders.
