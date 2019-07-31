@@ -4,7 +4,7 @@
 
 If you not quite ready to jump into a full-fledged integration with ShineOn or OrderDesk. The CSV import feature may serve as a good stop-gap until you're ready to allocate more technical resources.
 
-### In a nutshell
+### Basic Instructions
 
 - Export a CSV of orders including line item data with SKU number, an artwork URL and custom properties (if applicable)
     - The artwork URL must accept cross origin requests. If artwork is in a private cdn bucket, the URL must be signed so our servers can download the file.
