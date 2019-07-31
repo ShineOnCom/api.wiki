@@ -1,4 +1,4 @@
-## CSV Import Feature
+## Import a CSV of Orders
 
 > This article describes how to import orders into your partner account using a CSV
 
