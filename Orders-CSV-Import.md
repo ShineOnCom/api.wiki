@@ -10,7 +10,7 @@ If you not quite ready to jump into a full-fledged integration with ShineOn or O
 - In your [partner admin](https://fulfillment.shineon.com/partner/import), upload the CSV
     - The app will validate your data before it tries to import everything
 - Initialize the import, the app will ingest your orders, and provide status
-- The import section will have a history of import and provide an action menu where you can download tracking information. Alternatively, you are able to download a CSV of all tracking information (with your order references) for a given date span.
+- The import section keeps a history of imports and provides an action menu where you can download tracking information. Alternatively, you are able to download a CSV of all tracking information (with your order references) for a given date span.
 
 ### Sample file (min spec)
 
@@ -113,3 +113,7 @@ And some more context describing each column name
 </tr>
 </tbody>
 </table>
+
+## Additional questions
+
+Please reach out to [api@shineon.com](mailto:api@shineon.com) if you have more questions.
