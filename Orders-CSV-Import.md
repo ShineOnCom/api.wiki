@@ -19,7 +19,7 @@ If you not quite ready to jump into a full-fledged integration with ShineOn or O
 A raw example of the min spec.
 
 `
-source_id,line_item_id,line_item_sku,line_item_quantity,line_item_print_url,line_item_engraving_line1,line_item_engraving_line2,email,shipping_name,shipping_address1,shipping_city,shipping_zip,shipping_country_code
+source_id,line_item_id,line_item_sku,line_item_quantity,line_item_print_url,line_item_engraving_line1,line_item_engraving_line2,email,shipping_name,shipping_address1,shipping_city,shipping_state,shipping_zip,shipping_country_code
 `
 
 And some more context describing each column name
@@ -72,32 +72,43 @@ And some more context describing each column name
 </tr>
 <tr>
 <td>email</td>
-<td><pre>email@example.com</pre></td>
+<td><pre>homer@simpsons.com</pre></td>
 <td>Buyer's email</td>
 </tr>
 <tr>
 <td>shipping_name</td>
-<td><pre></pre></td>
+<td><pre>Homer Simipson</pre></td>
 <td>Buyer's name</td>
 </tr>
 <tr>
 <td>shipping_address1</td>
-<td><pre></pre></td>
+<td><pre>742 Evergreen Terrace</pre></td>
 <td>Buyer's address</td>
 </tr>
 <tr>
 <td>shipping_city</td>
-<td><pre></pre></td>
+<td><pre>Springfield</pre></td>
 <td>Buyer's city</td>
 </tr>
 <tr>
+<tr>
+<td>shipping_city</td>
+<td><pre>Springfield</pre></td>
+<td>Buyer's city</td>
+</tr>
+<tr>
+<td>shipping_state</td>
+<td><pre>MA</pre></td>
+<td>Buyer's state or province</td>
+</tr>
+<tr>
 <td>shipping_zip</td>
-<td><pre></pre></td>
+<td><pre>01020</pre></td>
 <td>Buyer's zip or province code</td>
 </tr>
 <tr>
 <td>shipping_country_code</td>
-<td><pre></pre></td>
+<td><pre>US</pre></td>
 <td>Buyer's country code [(alpha-2)](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)</td>
 </tr>
 </tbody>
