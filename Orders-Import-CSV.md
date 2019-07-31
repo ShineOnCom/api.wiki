@@ -29,87 +29,104 @@ And some more context describing each column name
 <tr>
 <th>Column</th>
 <th>Example</th>
-<th>Context</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>source_id</td>
-<td><pre>ABC12345</pre></td>
-<td>Your company's order id delegated to the sale. Not to be confused with the SHINE id order number our services will attach to your record.</td>
+<td>
+<pre>ABC12345</pre>
+<p>Your company's order id delegated to the sale. Not to be confused with the SHINE id order number our services will attach to your record.</p>
+</td>
 </tr>
 <tr>
 <td>source_line_item_id</td>
-<td><pre>EFG67890</pre></td>
-<td>You may benefit from supplying a line item id, otherwise we'll generate one for you. Occasionally, our team will ship items for an order in different shipments. Specifying your own line item id here can simplify resolving tracking information for a specific line item later.</td>
+<td>
+<pre>EFG67890</pre>
+<p>You may benefit from supplying a line item id, otherwise we'll generate one for you. Occasionally, our team will ship items for an order in different shipments. Specifying your own line item id here can simplify resolving tracking information for a specific line item later.</p>
+</td>
 </tr>
 <tr>
 <td>line_item_sku</td>
-<td><pre>SO-1234</pre></td>
-<td><strong>IMPORTANT: </strong>Must contain valid Sku assigned to your account.</td>
+<td>
+<pre>SO-1234</pre>
+<p><strong>IMPORTANT: </strong>Must contain valid Sku assigned to your account.</p>
+</td>
 </tr>
 <tr>
 <td>line_item_quantity</td>
-<td><pre>1</pre></td>
-<td>Quantity of 0 or less will result in record not being imported.</td>
+<td>
+<pre>1</pre>
+<p>Quantity of 0 or less will result in record not being imported.</p>
+</td>
 </tr>
 <tr>
 <td>line_item_print_url</td>
-<td colspan="2">
+<td>
 <pre>https://shineon-cdn-public.s3.amazonaws.com/tests/transparent-example.png</pre>
 <p>The artwork URL must accept cross origin requests. If artwork is in a private cdn bucket, the URL must be signed so our servers can download the file.</p>
 </td>
 </tr>
 <tr>
 <td>line_item_engraving_line1</td>
-<td><pre>Your words here</pre></td>
-<td><strong>IMPORTANT: </strong>You must specify a SKU which accepts engraving, personalized engraving comes with an up charge, so specifying the proper SKU is required.</td>
+<td><pre>Your words here</pre>
+<p><strong>IMPORTANT: </strong>You must specify a SKU which accepts engraving, personalized engraving comes with an up charge, so specifying the proper SKU is required.</p>
+</td>
 </tr>
 <tr>
 <td>line_item_engraving_line2</td>
-<td><pre>More words here</pre></td>
-<td><strong>IMPORTANT: </strong>You must specify a SKU which accepts engraving, personalized engraving comes with an up charge, so specifying the proper SKU is required.</td>
+<td><pre>More words here</pre>
+<p><strong>IMPORTANT: </strong>You must specify a SKU which accepts engraving, personalized engraving comes with an up charge, so specifying the proper SKU is required.</p>
+</td>
 </tr>
 <tr>
 <td>email</td>
-<td><pre>homer@simpsons.com</pre></td>
-<td>Buyer's email</td>
+<td>
+<pre>homer@simpsons.com</pre>
+<p>Buyer's email</p>
+</td>
 </tr>
 <tr>
 <td>shipping_name</td>
-<td><pre>Homer Simipson</pre></td>
-<td>Buyer's name</td>
+<td>
+<pre>Homer Simipson</pre>
+<p>Buyer's name</p>
+</td>
 </tr>
 <tr>
 <td>shipping_address1</td>
-<td><pre>742 Evergreen Terrace</pre></td>
-<td>Buyer's address</td>
+<td>
+<pre>742 Evergreen Terrace</pre>
+<p>Buyer's address</p>
+</td>
 </tr>
 <tr>
 <td>shipping_city</td>
-<td><pre>Springfield</pre></td>
-<td>Buyer's city</td>
-</tr>
-<tr>
-<tr>
-<td>shipping_city</td>
-<td><pre>Springfield</pre></td>
-<td>Buyer's city</td>
+<td>
+<pre>Springfield</pre>
+<p>Buyer's city</p>
+</td>
 </tr>
 <tr>
 <td>shipping_state</td>
-<td><pre>MA</pre></td>
-<td>Buyer's state or province</td>
+<td>
+<pre>MA</pre>
+<p>Buyer's state or province</p>
+</td>
 </tr>
 <tr>
 <td>shipping_zip</td>
-<td><pre>01020</pre></td>
-<td>Buyer's zip or province code</td>
+<td>
+<pre>01020</pre>
+<p>Buyer's zip or province code</p>
+</td>
 </tr>
 <tr>
 <td>shipping_country_code</td>
-<td><pre>US</pre></td>
-<td>Buyer's country code [(alpha-2)](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)</td>
+<td>
+<pre>US</pre>
+<p>Buyer's country code [(alpha-2)](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)</p>
+</td>
 </tr>
 </tbody>
 </table>
