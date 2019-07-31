@@ -18,4 +18,4 @@
 
 > Orders `hasMany` LineItem(s), and LineItem `hasOne` Sku.
 
-You are able to view and manage your orders in the `Orders` section in your <a href="https://fulfillment.shineon.com/">partner admin</a>.
+You are able to view and manage your orders in the `Orders` section in your <a href="https://fulfillment.shineon.com/">partner admin</a>. If you're not quite ready to take on an integration, you also have the ability to [import a CSV of orders](https://github.com/ShineOnCom/api/wiki/Orders-Import-CSV).
