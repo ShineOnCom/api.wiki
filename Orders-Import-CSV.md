@@ -45,84 +45,97 @@ And some more context describing each column name
 <h3>source_id</h3>
 <pre>ABC12345</pre>
 <p><strong>IMPORTANT: </strong>This field is unique to your `order` sent to our API, so multiple records with the same source_id will result in your line items being rolled-up onto the same `order` with ShineOn. Your company's order id delegated to the sale. Not to be confused with the SHINE id order number our services will attach to your record.</p>
+<hr />
 
 
 
 <h3>source_line_item_id</h3>
 <pre>EFG67890</pre>
 <p>You may benefit from supplying a line item id, otherwise we'll generate one for you. Occasionally, our team will ship items for an order in different shipments. Specifying your own line item id here can simplify resolving tracking information for a specific line item later.</p>
+<hr />
 
 
 
 <h3>source_line_item_id</h3>
 <pre>SO-1234</pre>
 <p><strong>IMPORTANT: </strong>Must contain valid Sku assigned to your account.</p>
+<hr />
 
 
 
 <h3>line_item_quantity</h3>
 <pre>1</pre>
 <p>Quantity of 0 or less will result in record not being imported.</p>
-
+<hr />
 
 
 <h3>line_item_print_url</h3>
 <pre>https://shineon-cdn-public.s3.amazonaws.com/tests/transparent-example.png</pre>
 <p>The artwork URL must accept cross origin requests. If artwork is in a private cdn bucket, the URL must be signed so our servers can download the file.</p>
+<hr />
 
 
 
 <h3>line_item_engraving_line1</h3>
 <pre>Your words here</pre>
 <p><strong>IMPORTANT: </strong>You must specify a SKU which accepts engraving, personalized engraving comes with an up charge, so specifying the proper SKU is required.</p>
+<hr />
 
 
 
 <h3>line_item_engraving_line2</h3>
 <pre>More words here</pre>
 <p><strong>IMPORTANT: </strong>You must specify a SKU which accepts engraving, personalized engraving comes with an up charge, so specifying the proper SKU is required.</p>
+<hr />
 
 
 
 <h3>email</h3>
 <pre>homer@simpsons.com</pre>
 <p>Buyer's email</p>
+<hr />
 
 
 
 <h3>shipping_name</h3>
 <pre>Homer Simipson</pre>
 <p>Buyer's name</p>
+<hr />
 
 
 
 <h3>shipping_address1</h3>
 <pre>742 Evergreen Terrace</pre>
 <p>Buyer's address</p>
+<hr />
 
 
 
 <h3>shipping_city</h3>
 <pre>Springfield</pre>
 <p>Buyer's city</p>
+<hr />
 
 
 
 <h3>shipping_state</h3>
 <pre>MA</pre>
 <p>Buyer's state or province</p>
+<hr />
 
 
 
 <h3>shipping_zip</h3>
 <pre>01020</pre>
 <p>Buyer's zip or province code</p>
+<hr />
 
 
 
 <h3>shipping_country_code</h3>
 <pre>US</pre>
 <p>Buyer's country code [(alpha-2)](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)</p>
+<hr />
 
 
 
