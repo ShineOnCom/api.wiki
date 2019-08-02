@@ -4,13 +4,25 @@
 
 If you not quite ready to jump into a full-fledged integration with ShineOn or OrderDesk. The CSV import feature may serve as a good stop-gap until you're ready to allocate more technical resources.
 
-### In a nutshell
+### Partner Imports Section
 
-- Export a CSV of orders including line item data with SKU number, an artwork URL and custom properties (if applicable)
-- In your [partner admin](https://fulfillment.shineon.com/partner/import), upload the CSV
-    - The app will validate your data before it tries to import everything
-- Initialize the import, the app will ingest your orders, and provide status
-- The import section keeps a history of imports and provides an action menu where you can download tracking information. Alternatively, you are able to download a CSV of all tracking information (with your order references) for a given date span.
+> The [imports section](https://fulfillment.shineon.com/partner/import_order_batches) is available on your partner account under the `Orders` menu. Please [request access](mailto:api@shineon.com) to this feature if you would like to use it.
+
+- View a history of your imports, and their state
+- Upload and import a CSV of orders to be sent to production at ShineOn
+- Download tracking information for your previous imports (if applicable)
+- Upload a zip file of labels for your import
+
+### How it works
+
+- You export a CSV of order and order line item data from your system
+    - See criteria below for how to structure your CSV
+    - All line items for a order (shipment) must appear on the same CSV
+    - Records in your CSV will be grouped by `source_id` to create a single order with our API
+- You upload that CSV into the [Imports section](https://fulfillment.shineon.com/partner/import_order_batches) in the ShineOn Partner admin.
+- You (optionally) download a new CSV (2 or more days later) from ShineOn of order identifiers and tracking numbers. This may be used to relay the information back into your own system.
+- You (optionally) upload labels for the group of orders in your CSV
+    - You must contact ShineOn and receive prior authorization if you plan to provide your own shipping labels
 
 ### Sample file (min spec)
 
@@ -36,7 +48,7 @@ And some more context describing each column name
 <td>source_id</td>
 <td>
 <pre>ABC12345</pre>
-<p>Your company's order id delegated to the sale. Not to be confused with the SHINE id order number our services will attach to your record.</p>
+<p><strong>IMPORTANT: </strong>This field is unique to your `order` sent to our API, so multiple records with the same source_id will result in your line items being rolled-up onto the same `order` with ShineOn. Your company's order id delegated to the sale. Not to be confused with the SHINE id order number our services will attach to your record.</p>
 </td>
 </tr>
 <tr>
