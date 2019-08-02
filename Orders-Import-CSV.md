@@ -44,7 +44,7 @@ And some more context describing each column name
 
 <h3>source_id</h3>
 <pre>ABC12345</pre>
-<p><strong>IMPORTANT: </strong>This field is unique to your `order` sent to our API, so multiple records with the same source_id will result in your line items being rolled-up onto the same `order` with ShineOn. Your company's order id delegated to the sale. Not to be confused with the SHINE id order number our services will attach to your record.</p>
+<p><strong>IMPORTANT: </strong>This field is unique to your `order` sent to our API, so multiple records with the same source_id will result in your line items being grouped onto the same `order` with ShineOn.</p>
 <hr />
 
 
