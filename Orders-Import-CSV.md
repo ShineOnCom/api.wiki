@@ -10,6 +10,8 @@ If you not quite ready to jump into a full-fledged integration with ShineOn or O
 
 > The [imports section](https://fulfillment.shineon.com/partner/import_order_batches) is available on your partner account under the `Orders` menu. Please [request access](mailto:api@shineon.com) to this feature if you would like to use it.
 
+What can you do in this section?
+
 - View a history of your imports, and their state
 - Upload and import a CSV of orders to be sent to production at ShineOn
 - Download tracking information for your previous imports (if applicable)
