@@ -134,7 +134,7 @@ And some more context describing each column name
 
 <h3>shipping_country_code</h3>
 <pre>US</pre>
-<p>Buyer's country code [alpha-2](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)</p>
+<p>Buyer's country code [alpha 2](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)</p>
 <hr />
 
 
