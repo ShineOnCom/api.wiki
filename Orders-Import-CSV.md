@@ -58,7 +58,7 @@ And some more context describing each column name
 
 
 
-<h3>source_line_item_id</h3>
+<h3>line_item_sku</h3>
 <pre>SO-1234</pre>
 <p><strong>IMPORTANT: </strong>Must contain valid Sku assigned to your account.</p>
 <hr />
