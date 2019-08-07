@@ -78,16 +78,16 @@ And some more context describing each column name
 
 
 
-<h3>line_item_engraving_line1</h3>
+<h3>line_item_engraving_line1 *</h3>
 <pre>Your words here</pre>
-<p><strong>IMPORTANT: </strong>You must specify a SKU which accepts engraving, personalized engraving comes with an up charge, so specifying the proper SKU is required.</p>
+<p><strong>IMPORTANT: </strong>This field is required if your SKU has personalized engravings</p>
 <hr />
 
 
 
-<h3>line_item_engraving_line2</h3>
+<h3>line_item_engraving_line2 *</h3>
 <pre>More words here</pre>
-<p><strong>IMPORTANT: </strong>You must specify a SKU which accepts engraving, personalized engraving comes with an up charge, so specifying the proper SKU is required.</p>
+<p><strong>IMPORTANT: </strong>This field is required if your SKU has personalized engravings</p>
 <hr />
 
 
