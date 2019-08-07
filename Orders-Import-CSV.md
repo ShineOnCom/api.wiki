@@ -42,7 +42,9 @@ A raw example of the min spec.
 source_id,line_item_id,line_item_sku,line_item_quantity,line_item_print_url,line_item_engraving_line1,line_item_engraving_line2,email,shipping_name,shipping_address1,shipping_city,shipping_state,shipping_zip,shipping_country_code
 `
 
-And some more context describing each column name
+#### Please include these headers in your CSV
+
+Here is some more context describing each column name
 
 <h3>source_id</h3>
 <pre>ABC12345</pre>
