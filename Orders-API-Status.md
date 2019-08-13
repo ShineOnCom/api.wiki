@@ -7,7 +7,11 @@ An order can have the following status:
 * `shipped` - order was fulfilled.
 * `cancelled` - order was cancelled.
 
-**If the order status is currently `on_hold` or `awaiting_payment`** we can change its status by using one of the methods below.
+**If the order status is currently `on_hold` or `awaiting_payment`** we can change its status by using one of the methods below:
+* Ready Flag - When creating or updating an order.
+* POST /orders/{order_id}/hold
+* POST /orders/{order_id}/ready
+* POST /orders/{order_id}/cancel
 
 ### Ready flag
 
