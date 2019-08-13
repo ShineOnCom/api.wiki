@@ -7,8 +7,7 @@ An order can have the following status:
 * `shipped`
 * `cancelled`
 
-**API enables changing the order status **
-**if the order is currently `on_hold` or `awaiting_payment`**
+**If the order is currently `on_hold` or `awaiting_payment`** we can change its status by using one of the methods below.
 
 ### Ready flag
 
