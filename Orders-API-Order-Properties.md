@@ -183,6 +183,19 @@
         </td>
     </tr>
     <tr>
+        <td>status</td>
+        <td>
+            <pre>"status": "awaiting_payment"</pre>
+            <p>The order status. Possible values are:
+            * `on_hold` - order not ready to be invoiced/produced.
+            * `awaiting_payment` - order ready to be invoiced/produced.
+            * `in_production` - order in production.
+            * `shipped` - order was fulfilled.
+            * `cancelled` - order was cancelled.
+            </p>
+        </td>
+    </tr>
+    <tr>
         <td>store_customer_id</td>
         <td>
             <pre>"store_customer_id": "123"</pre>
