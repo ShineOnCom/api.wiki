@@ -165,7 +165,7 @@
     }
 ]
 </pre>
-            <p>See [Line Item Properties](https://github.com/ShineOnCom/api/wiki/Orders-API-Line-Item-Properties) for more details.</p> 
+See [Line Item Properties](https://github.com/ShineOnCom/api/wiki/Orders-API-Line-Item-Properties) for more details.
         </td>
     </tr>
     <tr>
