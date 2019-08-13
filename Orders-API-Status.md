@@ -75,7 +75,7 @@ Example:
 
 **POST /v1/orders/20018/cancel**
 
-Response (200 STATUS CODE):
+Response (202 STATUS CODE):
 ```
 {
     "order": {
