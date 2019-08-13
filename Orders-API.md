@@ -8,6 +8,10 @@
     
     * [**GET /v1/orders/{order_id}** - Retrieves a specific order](https://github.com/ShineOnCom/api/wiki/Orders-API-Get-Single-Order)
     
+    * [**POST /v1/orders/{order_id}/hold** - Hold an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#hold-endpoint)
+
+    * [**POST /v1/orders/{order_id}/ready** - Release an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#ready-endpoint)
+    
     * [**POST /v1/orders/{order_id}/cancel** - Cancel an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#cancel-endpoint)
     
     * [**POST /v1/orders** - Creating an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Creating-an-Order)
