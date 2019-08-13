@@ -1,6 +1,6 @@
 ### POST /v1/orders/{order_id}/cancel
 
-Cancel an order
+Cancel an order, changing its status to `cancelled`.
 
 Example:
 
