@@ -1,11 +1,11 @@
 ### Order Status
 
 An order can have the following status:
-* `on_hold`
-* `awaiting_payment`
-* `in_production`
-* `shipped`
-* `cancelled`
+* `on_hold` - order not ready to be invoiced/produced.
+* `awaiting_payment` - order ready to be invoiced/produced.
+* `in_production` - order in production.
+* `shipped` - order was fulfilled.
+* `cancelled` - order was cancelled.
 
 **If the order status is currently `on_hold` or `awaiting_payment`** we can change its status by using one of the methods below.
 
