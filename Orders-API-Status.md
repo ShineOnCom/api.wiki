@@ -8,7 +8,7 @@ An order can have the following status:
 * `cancelled` - order was cancelled.
 
 **If the order status is currently `on_hold` or `awaiting_payment`** we can change its status by using one of the methods below:
-* Ready Flag - When creating or updating an order.
+* [Ready Flag](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#ready-flag) - When creating or updating an order.
 * [Hold Endpoint](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#hold-endpoint)
 * [Ready Endpoint](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#ready-endpoint)
 * [Cancel Endpoint](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#cancel-endpoint)
