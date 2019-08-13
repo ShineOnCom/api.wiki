@@ -23,6 +23,24 @@ Sending `ready: 1` will set the order status to `awaiting_payment`.
 
 Not sending this flag will set the default status of `awaiting_payment`.
 
+### POST /v1/orders/{order_id}/hold
+
+Hold order from being invoiced/produced, changing its status to `on_hold`.
+
+Example:
+
+**POST /v1/orders/20018/hold**
+
+Response:
+```
+{
+    "order": {
+        "id": 20018,
+        "status": "on_hold",
+        "on_hold_reason": null,
+        (...)
+}
+```
 
 ### POST /v1/orders/{order_id}/ready
 
@@ -38,6 +56,25 @@ Response:
     "order": {
         "id": 20018,
         "status": "awaiting_payment",
+        "on_hold_reason": null,
+        (...)
+}
+```
+
+### POST /v1/orders/{order_id}/cancel
+
+Cancel an order, changing its status to `cancelled`.
+
+Example:
+
+**POST /v1/orders/20018/cancel**
+
+Response:
+```
+{
+    "order": {
+        "id": 20018,
+        "status": "cancelled",
         "on_hold_reason": null,
         (...)
 }
