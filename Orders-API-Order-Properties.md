@@ -197,8 +197,8 @@ The order status. Possible values are:
     <tr>
         <td>store_customer_id</td>
         <td>
-            <pre>"store_customer_id": "123"</pre>
-            <p>The store's customer_id.</p>
+            `"store_customer_id": "123"`
+            The store's customer_id.
         </td>
     </tr>
     </tbody>
