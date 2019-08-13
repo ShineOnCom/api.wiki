@@ -187,17 +187,19 @@ See [Line Item Properties](https://github.com/ShineOnCom/api/wiki/Orders-API-Lin
         <td>
             <pre>"status": "awaiting_payment"</pre>
 The order status. Possible values are:
-* `on_hold` - order not ready to be invoiced/produced.
-* `awaiting_payment` - order ready to be invoiced/produced.
-* `in_production` - order in production.
-* `shipped` - order was fulfilled.
-* `cancelled` - order was cancelled.
+<ul>
+<li>`on_hold` - order not ready to be invoiced/produced.</li>
+<li>`awaiting_payment` - order ready to be invoiced/produced.</li>
+<li>`in_production` - order in production.</li>
+<li>`shipped` - order was fulfilled.</li>
+<li>`cancelled` - order was cancelled.</li>
+</ul>
         </td>
     </tr>
     <tr>
         <td>store_customer_id</td>
         <td>
-            `"store_customer_id": "123"`
+            <pre>"store_customer_id": "123"</pre>
             The store's customer_id.
         </td>
     </tr>
