@@ -39,7 +39,7 @@ Response:
     "order": {
         "id": 20018,
         "status": "on_hold",
-        "on_hold_reason": null,
+        "on_hold_reason": "seller_toggle",
         (...)
 }
 ```
