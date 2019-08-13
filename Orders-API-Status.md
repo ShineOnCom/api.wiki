@@ -12,9 +12,12 @@ An order can have the following status:
 
 ### Ready flag
 
-The POST /v1/orders and PUT /v1/orders/{order_id} accept a boolean `ready` flag.
+The **POST /v1/orders** and **PUT /v1/orders/{order_id}** accept a boolean `ready` flag.
+
 Sending `ready: 0` will set the order status to `on_hold`.
+
 Sending `ready: 1` will set the order status to `awaiting_payment`.
+
 Not sending this flag will set the default status of `awaiting_payment`.
 
 
