@@ -7,6 +7,15 @@ An order can have the following status:
 * `shipped`
 * `cancelled`
 
+**API enables changing the order status **
+**if the order is currently `on_hold` or `awaiting_payment`**
+
+### Ready flag
+
+The POST /v1/orders and PUT /v1/orders/{order_id} accept a boolean `ready` flag.
+Sending `ready: 0` will set the order status to `on_hold`.
+Sending `ready: 1` will set the order status to `awaiting_payment`.
+Not sending this flag will set the default status of `awaiting_payment`.
 
 
 ### POST /v1/orders/{order_id}/ready
