@@ -33,7 +33,7 @@ Example:
 
 **POST /v1/orders/20018/hold**
 
-Response:
+Response (200 STATUS CODE):
 ```
 {
     "order": {
@@ -54,7 +54,7 @@ Example:
 
 **POST /v1/orders/20018/ready**
 
-Response:
+Response (200 STATUS CODE):
 ```
 {
     "order": {
@@ -75,7 +75,7 @@ Example:
 
 **POST /v1/orders/20018/cancel**
 
-Response:
+Response (200 STATUS CODE):
 ```
 {
     "order": {
