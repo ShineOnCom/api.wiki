@@ -9,9 +9,9 @@ An order can have the following status:
 
 **If the order status is currently `on_hold` or `awaiting_payment`** we can change its status by using one of the methods below:
 * Ready Flag - When creating or updating an order.
-* POST /orders/{order_id}/hold
-* POST /orders/{order_id}/ready
-* POST /orders/{order_id}/cancel
+* Hold Enpoint
+* Ready Endpoint
+* Cancel Endpoint
 
 ### Ready flag
 
@@ -22,6 +22,8 @@ Sending `ready: 0` will set the order status to `on_hold`.
 Sending `ready: 1` will set the order status to `awaiting_payment`.
 
 Not sending this flag will set the default status of `awaiting_payment`.
+
+[Hold Endpoint](#hold-enpoint)
 
 ### POST /v1/orders/{order_id}/hold
 
