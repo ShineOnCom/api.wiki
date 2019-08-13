@@ -1,3 +1,14 @@
+### Order Status
+
+An order can have the following status:
+* `on_hold`
+* `awaiting_payment`
+* `in_production`
+* `shipped`
+* `cancelled`
+
+
+
 ### POST /v1/orders/{order_id}/ready
 
 Flag an order as ready to be invoiced/produced, changing its status to `awaiting_payment`.
