@@ -9,9 +9,9 @@ An order can have the following status:
 
 **If the order status is currently `on_hold` or `awaiting_payment`** we can change its status by using one of the methods below:
 * Ready Flag - When creating or updating an order.
-* [Hold Endpoint](#hold-enpoint)
-* Ready Endpoint
-* Cancel Endpoint
+* [Hold Endpoint](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#hold-endpoint)
+* [Ready Endpoint](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#ready-endpoint)
+* [Cancel Endpoint](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#cancel-endpoint)
 
 ### Ready flag
 
@@ -44,7 +44,9 @@ Response:
 }
 ```
 
-### POST /v1/orders/{order_id}/ready
+### Ready Endpoint
+
+#### POST /v1/orders/{order_id}/ready
 
 Flag an order as ready to be invoiced/produced, changing its status to `awaiting_payment`.
 
@@ -63,7 +65,9 @@ Response:
 }
 ```
 
-### POST /v1/orders/{order_id}/cancel
+### Cancel Endpoint
+
+#### POST /v1/orders/{order_id}/cancel
 
 Cancel an order, changing its status to `cancelled`.
 
