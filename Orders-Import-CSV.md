@@ -53,7 +53,7 @@ Here is some more context describing each column name
 
 
 
-<h3>source_line_item_id</h3>
+<h3>line_item_id</h3>
 <pre>EFG67890</pre>
 <p>You may benefit from supplying a line item id, otherwise we'll generate one for you. Occasionally, our team will ship items for an order in different shipments. Specifying your own line item id here can simplify resolving tracking information for a specific line item later.</p>
 <hr />
