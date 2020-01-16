@@ -13,6 +13,8 @@ Contact api@shineon.com to get involved.
 
 Review the [order properties](https://github.com/ShineOnCom/api/wiki/Orders-API-Order-Properties) that compose an order, checkout our [endpoints](https://github.com/ShineOnCom/api/wiki/Orders-API) for orders, and learn how to accept a [shipment notification](https://github.com/ShineOnCom/api/wiki/Orders-API-Shipment-Notification) (receive tracking) for the orders you send to us.
 
+We also have a [CSV Import Tool](https://github.com/ShineOnCom/api/wiki/Orders-Import-CSV) if you're not ready to do an integration or what to give ShineOn a try before a full-fledged integration.
+
 ## [Skus API](https://github.com/ShineOnCom/api/wiki/Skus-API)
 
 > The skus API enables partners to get all its available skus.
