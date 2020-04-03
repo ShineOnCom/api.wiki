@@ -1,7 +1,8 @@
 When there is a change with the fulfillment status of this order, 
-we will make a POST request to the order's `shipment_notification_url` 
+we will make a POST request to the order's `shipment_notification_url` you provided when the order was sent to us.
 
 ### Payload Example
+
 ```
 {
   "order": {
