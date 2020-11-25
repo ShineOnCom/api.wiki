@@ -1,8 +1,17 @@
 # Get Started!
 
-> Want to automate the resale of print on-demand jewelry on your platform? 
+> Want to automate the resale of [print on-demand jewelry](https://shineon.com/pages/sellers) on your platform? 
 
-Please contact our accounts team at [invites@shineon.com](mailto:invites@shineon.com) for information!!!
+You can start sending us [CSVs right now](https://shineon.com/pages/sellers).
+
+Got something bigger in mind? We also have an API, contact our [accounts team to start conversation](mailto:invites@shineon.com) :blush: !!!
+
+Our [CSV Import Tool](https://github.com/ShineOnCom/api/wiki/Orders-Import-CSV) allows you to prove your business case prior to a tech investment.
+
+---
+
+If you're tech savvy, and prefer to play around first, checkout our API ...
+
 
 # API Docs
 
@@ -13,8 +22,6 @@ Please contact our accounts team at [invites@shineon.com](mailto:invites@shineon
 > The orders API enables partners to send orders to our fulfillment center. Access is available upon request and review of your application. Please feel free to review our API, and inquiry for more details if you wish to get involved.
 
 Review the [order properties](https://github.com/ShineOnCom/api/wiki/Orders-API-Order-Properties) that compose an order, checkout our [endpoints](https://github.com/ShineOnCom/api/wiki/Orders-API) for orders, and learn how to accept a [shipment notification](https://github.com/ShineOnCom/api/wiki/Orders-API-Shipment-Notification) (receive tracking) for the orders you send to us.
-
-We also have a [CSV Import Tool](https://github.com/ShineOnCom/api/wiki/Orders-Import-CSV) if you're not ready to do an integration or what to give ShineOn a try before a full-fledged integration.
 
 ## [Skus API](https://github.com/ShineOnCom/api/wiki/Skus-API)
 
