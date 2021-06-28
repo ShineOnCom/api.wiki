@@ -10,7 +10,9 @@ Retrieves a single sku
 {  
   "sku": {
     "sku": "SO-20023",
-    "title": "Luxury Bangle (Silver)",
+    "title": "Snake Chain (Silver) / With Personalized Engraving Text",
+    "product_title": "Heart",
+    "variant_title": "Snake Chain (Silver)",
     "product_id": 20014,
     "base_cost": "9.97",
     "artwork": {
@@ -22,10 +24,10 @@ Retrieves a single sku
     },
     "properties": {
       "buyer_uploads": 0,
-      "engravings": "0",
+      "engravings": "2",
       "metal": "stainless",
-      "type": "bangle",
-      "shape": "circle",
+      "type": "necklace",
+      "shape": "heart",
       "size_option": "0"
     },
     "created_at": "2019-01-28T17:15:40+00:00",
