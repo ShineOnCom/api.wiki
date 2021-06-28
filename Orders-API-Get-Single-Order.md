@@ -28,9 +28,10 @@ Response:
          "email": "test@shineon.com",
          "note": null,
          "test": true,
-         "currency": null,
-         "total_price": "39.95",
-         "subtotal_price": "39.95",
+         "subtotal_price": 14.97,
+         "total_shipping": 10.5,
+         "total_price": 25.47,
+         "currency": "USD",
          "total_weight": 28,
          "total_tax": "0.00",
          "name": "SHINE-30018",
@@ -41,15 +42,24 @@ Response:
          "cancel_reason": "canceled_by_seller",
          "line_items": [
              {
-                 "id": 20017,
-                 "store_line_item_id": "000021548171614",
-                 "sku": "SO-20021",
-                 "title": "Stainless Pendant & Necklace",
-                 "quantity": 1,
-                 "price": "39.95",
-                 "grams": 28,
-                 "properties": []
-             }
+                "id": 20017,
+                "store_line_item_id": "000021548171614",
+                "sku": "SO-20021",
+                "title": "Military Chain (Silver) / Yes",
+                "quantity": 1,
+                "price": 9.97,
+                "grams": 28,
+                "properties": {
+                    "Engraving Line 1": "Line 1",
+                    "Engraving Line 2": "Line 2"
+                }
+            },
+            {
+                "id": 20018,
+                "title": "Engraving",
+                "quantity": 1,
+                "price": 5
+            }
          ],
          "billing_address": {
              "first_name": "John",
