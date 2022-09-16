@@ -4,7 +4,7 @@
 
 You can start sending us [CSVs right now](https://shineon.com/pages/sellers).
 
-Got something bigger in mind? We also have an API, contact our [accounts team to start conversation](mailto:invites@shineon.com) :blush: !!!
+Got something bigger in mind? We also have an API, contact our [accounts team to start conversation](mailto:support@shineon.com) :blush: !!!
 
 Our [CSV Import Tool](https://github.com/ShineOnCom/api/wiki/Orders-Import-CSV) allows you to prove your business case prior to a tech investment.
 
