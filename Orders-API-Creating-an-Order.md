@@ -176,6 +176,7 @@ Request body:
   "order": {
     "source_id": 1548951549,
     "shipment_notification_url": "http://someurl.com/notification",
+    "shipping_method": "standard-us",
     "source_name": "YHMC-5044-01",
     "source_url": "http://sourceurl.com",
     "packing_slip_url": "http://packingslipurl.com",
