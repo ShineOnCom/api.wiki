@@ -27,7 +27,7 @@
 </table>
 
 
-Response
+### Response:
 ```
 {
     "product_templates": [
