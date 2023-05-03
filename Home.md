@@ -34,3 +34,9 @@ Review the [sku properties](https://github.com/ShineOnCom/api/wiki/Skus-API-Sku-
 > Generate beautiful jewelry renders for your seller's products on the fly.
 
 Review the [render properties](https://github.com/ShineOnCom/api/wiki/Renders-API-Render-Properties) that transform your artwork into beautiful jewelry. And try our [endpoints](https://github.com/ShineOnCom/api/wiki/Renders-API) for creating incredible graphics with simple API requests.
+
+## [Product Templates API](https://github.com/ShineOnCom/api/wiki/Product-Templates-API)
+
+> The product templates API enables partners to get all our available templates to create their products
+
+Review the [product templates properties](https://github.com/ShineOnCom/api/wiki/Product-Templates-API-Properties) for all options. And try our [endpoints](https://github.com/ShineOnCom/api/wiki/Product-Templates-API) for creating incredible graphics with simple API requests.
