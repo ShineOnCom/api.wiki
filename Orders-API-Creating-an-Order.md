@@ -93,6 +93,33 @@ Request body:
 }
 ```
 
+> Note that within the `line_items` array, you can optionally pass `product_template` in place of `sku` when `sku` is not readily available to you. ShineOn will publish a product from the product template on your behalf if it doesn't already exist or help you resolve the correct `sku`. A sample request body passing a `product_template` will look somewhat like this:
+
+```
+{
+  "order": {
+      "source_id": 1548951379,
+      "email": "bob.norman@hostmail.com",
+      "shipment_notification_url": "http://url.com/notification",
+      "line_items": [
+        {
+          "store_line_item_id": 1548951379,	
+          "product_template": "PT-1001",
+          "quantity": 1
+        }
+      ],
+      "shipping_address": {
+        "name": "Bob Norman",
+        "address1": "Chestnut Street 92",
+        "city": "Louisville",
+        "zip": "40202",
+        "country_code": "US"
+      }
+    }
+}
+```
+
+
 Response:
 ```json
 {
