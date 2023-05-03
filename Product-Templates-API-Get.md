@@ -1,46 +1,87 @@
-### GET `v1/renders/{render_id}`
+### GET `v1/product_templates`
 
 ### Example
 
-#### GET `v1/renders/740`
+#### GET `v1/product_templates`
 
 ```
 {
-    "render": {
-        "id": 740,
-        "make": null,
-        "artwork": {
-            "mask_src_url": "https://s3.amazonaws.com/path-to-cdn-file.png",
-            "optimized_height": 960,
-            "optimized_width": 960,
-            "upload_min_height": 2000,
-            "upload_min_width": 2000
-        },
-        "created_at": "2019-05-07T18:25:21+00:00",
-        "dark_available": false,
-        "default": true,
-        "default_output_format": "png",
-        "default_output_quality": 85,
-        "default_output_width": 1000,
-        "default_position": 1000,
-        "width": 1000,
-        "height": 1000,
-        "method": "simple",
-        "zone": {
-            "width": 556,
-            "height": 556,
-            "offset_x": "215.0000",
-            "offset_y": "344.0000"
-        },
-        "layers": {
-            "bottom_src": "https://s3.amazonaws.com/path-to-cdn-file.png",
-            "top_src": "https://s3.amazonaws.com/path-to-cdn-file.png",
-            "top_dark_src": null
-        },
-        "label": "snake-silver-straight-forward-buyer-upload-config-image",
-        "published_at": "2019-05-07T18:29:28+00:00",
-        "plain_image": false,
-        "updated_at": "2019-05-07T18:30:42+00:00"
-    }
+    "id": 2,
+    "product_template": "PT-2",
+    "parent_id": 1,
+    "siblings": [
+        3,
+        4,
+        5
+    ],
+    "engraving_sibling_id": 3,
+    "buyer_uploads": false,
+    "base_cost": 11.3,
+    "artwork_mask_src": "https://s3.amazonaws.com/shineon-cdn-victor-public/fulfillment/product_templates/1/prepress_src/2.png",
+    "title": "Military Chain (Silver)",
+    "position": 1,
+    "optimized_height": 1000,
+    "optimized_width": 548,
+    "upload_min_height": "2754",
+    "upload_min_width": "2754",
+    "metafields": {
+        "atc_upsell": "none",
+        "engravings": "0",
+        "metal": "stainless",
+        "type": "dog-chain",
+        "shape": "dogtag",
+        "size_option": "0"
+    },
+    "transformations": [
+        {
+            "id": 1,
+            "make": null,
+            "artwork": {
+                "mask_src_url": "https://s3.amazonaws.com/shineon-cdn-victor-public/fulfillment/product_templates/1/prepress_src/2.png",
+                "optimized_height": 1000,
+                "optimized_width": 548,
+                "upload_min_height": 2754,
+                "upload_min_width": 1500
+            },
+            "created_at": "2022-12-14T07:40:12+00:00",
+            "dark_available": false,
+            "default": false,
+            "default_output_format": "png",
+            "default_output_quality": 85,
+            "default_output_width": 1000,
+            "default_position": 1035,
+            "width": 1000,
+            "height": 1000,
+            "method": "perspective",
+            "zone": [
+                {
+                    "x": 586,
+                    "y": 287
+                },
+                {
+                    "x": 804,
+                    "y": 505
+                },
+                {
+                    "x": 385,
+                    "y": 905
+                },
+                {
+                    "x": 162,
+                    "y": 686
+                }
+            ],
+            "layers": {
+                "bottom_src": "https://s3.amazonaws.com/shineon-cdn-victor-public/fulfillment/transformations/1/background_src/2.png",
+                "top_src": "https://s3.amazonaws.com/shineon-cdn-victor-public/fulfillment/transformations/1/img_src/2.png",
+                "top_dark_src": null
+            },
+            "label": "dog-tag-2874",
+            "published_at": "2018-03-23T18:52:39+00:00",
+            "plain_image": false,
+            "updated_at": "2022-12-14T07:40:25+00:00"
+        }
+    ],
+    "published_at": "2018-04-05T19:29:25+00:00"
 }
 ```
