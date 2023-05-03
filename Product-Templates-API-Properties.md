@@ -24,11 +24,7 @@
         <tr>
             <td>siblings</td>
             <td>
-                <pre>"siblings": "[
-                    3,
-                    4,
-                    5
-                ]"</pre>
+                <pre>"siblings": "[3, 4, 5]"</pre>
                 <p>Related product templates</p>
             </td>
         </tr>
