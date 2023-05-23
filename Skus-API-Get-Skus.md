@@ -42,4 +42,4 @@ Response:
 }
 ```
 
-> To get the full render details for a given render id from the response above, please call the render endpoint
+> To get the full render details for a given render id from the response above, please call the [renders](https://github.com/ShineOnCom/api/wiki/Render-API-Get-Render) endpoint
