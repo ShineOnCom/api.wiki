@@ -41,3 +41,5 @@ Response:
   ]
 }
 ```
+
+> To get the full render details for a given render id from the response above, please call the render endpoint
