@@ -1,6 +1,6 @@
-### POST /v1/orders
+### POST /v2/orders
 
-Creates an order
+Creates an order with multiple personalizations
 
 * [**Request Body**](#request-body)
 * [**Validation Errors**](#validation-errors)
