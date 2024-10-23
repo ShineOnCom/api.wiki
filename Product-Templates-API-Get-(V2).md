@@ -6,7 +6,6 @@
 
 ##### Params
 
-start
 <table>
     <tbody>
         <tr>
@@ -25,10 +24,46 @@ start
             <td>buyer_upload</td>
             <td>Filter product templates. (1 or 0)</td>
         </tr>
+        <tr>
+            <td>search</td>
+            <td>Filter product templates by number. (eg PT-1)</td>
+        </tr>
     </tbody>
 </table>
-end
 
+##### Notes about personalizations
+The `personalizations` array in the response lists the acceptable personalizations for the given Product template. A personalization object is a piece of data point that is required for producing products created from the product template. They could be `text`, `images`, `select options` and so on. The table below explains each key.
+
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>key</td>
+            <td>A unique identifier of the personalization. This would be required when sending the value of the personalization on the orders endpoint</td>
+        </tr>
+        <tr>
+            <td>name</td>
+            <td>Name of the personalization.</td>
+        </tr>
+        <tr>
+            <td>type</td>
+            <td>Type of data allowed for the personalization. Options are `text`, `image_url`, `svg_url` and `choice`</td>
+        </tr>
+        <tr>
+            <td>required</td>
+            <td>If this personalization is required</td>
+        </tr>
+        <tr>
+            <td>validations</td>
+            <td>An object that shows the rules that would be applied to the personalization. Make sure the value provided already pass this validation rules to avoid an error on the orders endpoint</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Response:
 ```
