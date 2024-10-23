@@ -5,5 +5,8 @@
 * Render Endpoints
     
     * [**GET /v1/product_templates** - Retrieve list of product templates](https://github.com/ShineOnCom/api/wiki/Product-Templates-API-Get)
+
+    * [**GET /v2/product_templates** - Retrieve list of product templates including personalizations](https://github.com/ShineOnCom/api/wiki/Product-Templates-API-Get-(V2))
     
     * [**GET /v1/product_templates/{product_template_id}** - Get a product template by ID](https://github.com/ShineOnCom/api/wiki/Product-Templates-API-Get-By-Id)
+
