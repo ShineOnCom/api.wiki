@@ -6,7 +6,6 @@ Creates an order
 * [**Validation Errors**](#validation-errors)
 * [**Examples**](#examples)
     * [**Minimal request**](#minimal-order-request-body)
-    * [**Complete request**](#complete-order-request-body)
     
 ### Request body
 
