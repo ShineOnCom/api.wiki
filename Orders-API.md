@@ -9,6 +9,8 @@
     * [**GET /v1/orders/{order_id}** - Retrieves a specific order](https://github.com/ShineOnCom/api/wiki/Orders-API-Get-Single-Order)
     
     * [**POST /v1/orders** - Creating an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Creating-an-Order)
+   
+    * [**POST /v2/orders** - Creating an order with multiple personalizations](https://github.com/ShineOnCom/api/wiki/Orders-API-Creating-an-Order-(V2))
     
     * [**PUT /v1/orders/{order_id}** - Updating an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Updating-an-Order)
             
