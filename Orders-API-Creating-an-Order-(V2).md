@@ -1,0 +1,175 @@
+### POST /v1/orders
+
+Creates an order
+
+* [**Request Body**](#request-body)
+* [**Validation Errors**](#validation-errors)
+* [**Examples**](#examples)
+    * [**Minimal request**](#minimal-order-request-body)
+    * [**Complete request**](#complete-order-request-body)
+    
+### Request body
+
+The request body must have an `order` wrapper.
+
+The `order` must have:
+- a `store_order_id` or `source_id` - a order ID, unique for this store.
+- a `line_items` array
+- a `shipping_address` array
+- a `shipment_notification_url`
+
+Each `line_item` must have:
+- a `store_line_item_id` - a line item ID, unique for this store
+- a `product_template` - valid ShineOn Product Template number e.g. "PT-1"
+- a `quantity`
+- if the sku has personalized engraving it will require a properties object with the keys: `Engraving Line 1`, `Engraving Line 2`... You can send has many lines as the sku allows.
+- if the sku requires artwork it will require a `personalizations` property directly on the line_item. Refer to Product Templates V2 endpoint for available personalizations for the given `product_template`. See example payload below for the `personalizations` object structure.
+- if the sku is a ring it will require a property  with the key `Size (US)` and an integer value.     
+
+The `shipping_address` must have:
+- a `name` 
+- an `address1`
+- a `city`
+- a `zip`
+- a `country_code`
+
+Specifying the `shipping_method`:
+
+The `shipping_method` can be set has a property on the order.
+
+It's not required and it will default to the 'standard' shipping method applicable for that order.
+
+For example, for an order to USA it will default to `standard-us`.
+
+If there's no `shipping_method` specified for the country's order it will use the `international` shipping method.
+
+Shipping pricing is available in your partner account.
+
+### Validation Errors
+
+Possible Validation errors when creating an order:
+
+- Return a 422 if the body structure is invalid. There should be an "order" wrapper with nested props like "line_items", "shipping_address",...
+- Return a 422 if there's no `store_order_id` or `source_id` properties no the order.
+- Return a 422 if there's no `store_line_item_id` on each line_item.
+- Return a 422 if there's no `quantity` on each line_item.
+- Return a 406 if the order already exists for this user.
+- Return a 406 if the `shipment_notification_url` is missing or invalid.
+- Return a 422 if the Print SKU is missing.
+- Return a 404 if the Print SKU is not found.
+- Return a 406 if the Print URL is missing and the sku requires one.
+- Return a 406 if the address is malformed.
+- Return a 500 if an unhandle exception was thrown.
+
+### Examples
+
+* [**Minimal request**](#minimal-order-request-body)
+* [**Complete request**](#complete-order-request-body)
+    
+#### Minimal Order Request body:
+
+Request body:
+```
+{
+  "order": {
+      "source_id": 1548951379,
+      "email": "bob.norman@hostmail.com",
+      "shipment_notification_url": "http://url.com/notification",
+      "line_items": [
+        {
+          "store_line_item_id": 1548951379,	
+          "sku": "SO-20033",
+          "quantity": 1,
+          "personalizations": [
+            {
+                "key": "back",
+                "value": "https://shineon-cdn-victor-public.s3.amazonaws.com/an-image1.png"
+            }
+          ]
+        }
+      ],
+      "shipping_address": {
+        "name": "Bob Norman",
+        "address1": "Chestnut Street 92",
+        "city": "Louisville",
+        "zip": "40202",
+        "country_code": "US"
+      }
+    }
+}
+```
+
+Response:
+```json
+{
+    "order": {
+        "id": 20075,
+        "status": "on_hold",
+        "store_customer_id": null,
+        "store_order_id": "1548948755",
+        "source_id": "1548948755",
+        "source_url": null,
+        "source_name": null,
+        "source_po_number": null,
+        "packing_slip_url": null,
+        "shipment_notification_url": "http://url.com/notification",
+        "shipping_method": "standard-us",
+        "email": "bob.norman@hostmail.com",
+        "note": null,
+        "test": true,
+        "currency": null,
+        "total_price": "39.95",
+        "subtotal_price": "39.95",
+        "total_weight": 28,
+        "total_tax": "0.00",
+        "name": "SHINE-30075",
+        "phone": null,
+        "created_at": "2019-01-31T15:32:35+00:00",
+        "updated_at": "2019-01-31T15:32:35+00:00",
+        "cancelled_at": null,
+        "cancel_reason": null,
+        "line_items": [
+            {
+                "id": 20101,
+                "store_line_item_id": "1548948755",
+                "sku": "SO-20021",
+                "title": "Stainless Pendant & Necklace",
+                "quantity": 1,
+                "price": "39.95",
+                "grams": 28,
+                "properties": []
+            }
+        ],
+        "billing_address": {
+            "first_name": "Bob",
+            "address1": "Chestnut Street 92",
+            "phone": null,
+            "city": "Louisville",
+            "zip": "40202",
+            "province": null,
+            "country": null,
+            "last_name": "Norman",
+            "address2": null,
+            "company": null,
+            "name": "Bob Norman",
+            "country_code": "US",
+            "province_code": null
+        },
+        "shipping_address": {
+            "first_name": "Bob",
+            "address1": "Chestnut Street 92",
+            "phone": null,
+            "city": "Louisville",
+            "zip": "40202",
+            "province": null,
+            "country": null,
+            "last_name": "Norman",
+            "address2": null,
+            "company": null,
+            "name": "Bob Norman",
+            "country_code": "US",
+            "province_code": null
+        },
+        "fulfillments": []
+    }
+}
