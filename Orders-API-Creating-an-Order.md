@@ -92,6 +92,7 @@ Request body:
     }
 }
 ```
+> You may optionally pass `test` as `true` to treat this order as a test order
 
 > Note that within the `line_items` array, you can optionally pass `product_template` in place of `sku` when `sku` is not readily available to you. ShineOn will publish a product from the product template on your behalf if it doesn't already exist or help you resolve the correct `sku`. A sample request body passing a `product_template` will look somewhat like this:
 
