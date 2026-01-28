@@ -77,9 +77,16 @@ Line item properties (personalizations like engravings) can be updated even for 
 
 #### Accepted Property Name Formats
 
-Both human-readable and slugged formats are accepted:
+Property names can be provided in either human-readable or slugged format. The API will automatically normalize them:
 
-| Slugged Format | Normalized To | |----------------|---------------| | `engraving_line_1` | `Engraving Line 1` | | `engraving_line_2` | `Engraving Line 2` | | `engraving_font` | `Engraving Font` | | `size_us` | `Size (US)` |
+```javascript
+engraving_line_1  →  Engraving Line 1
+engraving_line_2  →  Engraving Line 2
+engraving_font    →  Engraving Font
+size_us           →  Size (US)
+```
+
+You can also use the display names directly (e.g., `"Engraving Line 1"`).
 
 ### Response
 
@@ -89,7 +96,16 @@ Returns the updated order object (same structure as the [Get Order](https://gith
 
 ### Error Responses
 
-| Status | Error | Description | |--------|-------|-------------| | `404` | `Not Found` | Order does not exist or does not belong to your account | | `406` | `Order not updatable` | Order is not in `on_hold` or `awaiting_payment` status | | `406` | `store_order_id mismatch` | The `store_order_id` in the request doesn't match the existing order | | `422` | `Unprocessable Entity` | Missing required fields or validation errors |
+__404 Not Found__\
+Order does not exist or does not belong to your account.
+
+__406 Not Acceptable__
+
+- Order is not in `on_hold` or `awaiting_payment` status
+- The `store_order_id` in the request doesn't match the existing order
+
+__422 Unprocessable Entity__\
+Missing required fields or validation errors. Check the response body for details.
 
 ### Example Request
 
