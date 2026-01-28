@@ -15,9 +15,34 @@ This endpoint is __only available__ when the order status is:
 
 This endpoint requires the __full order payload__. Please reference the [Creating an Order](https://github.com/ShineOnCom/api/wiki/Orders-API-Creating-an-Order) documentation for the complete request body structure and validation rules.
 
-### What Can Be Updated
+### Update Behavior
 
-| Field | Updatable | Notes | |-------|-----------|-------| | `shipping_address` | ✅ Yes | Full address can be changed | | `billing_address` | ✅ Yes | Full address can be changed | | `note` | ✅ Yes | Order notes | | `line_items[].sku` | ✅ Yes | Only if order hasn't gone to production | | `line_items[].quantity` | ✅ Yes | Only if order hasn't gone to production | | `line_items[].price` | ✅ Yes | Only if order hasn't gone to production | | `line_items[].properties` | ✅ Yes | Personalizations can always be updated | | `line_items[].store_line_item_id` | ❌ No | Cannot be changed after creation | | `line_items[].store_variant_id` | ❌ No | Cannot be changed after creation | | `store_order_id` | ❌ No | Cannot be changed after creation |
+#### Always Updatable
+
+These fields can be updated regardless of production status:
+
+- `shipping_address` — Full shipping address
+- `billing_address` — Full billing address
+- `note` — Order notes
+- `line_items[].properties` — Personalizations (engravings, custom text, etc.)
+
+#### Updatable Before Production
+
+These fields can only be updated if the order __has not yet gone to production__:
+
+- `line_items[].sku`
+- `line_items[].quantity`
+- `line_items[].price`
+
+#### Never Updatable
+
+These fields are locked after order creation:
+
+- `store_order_id`
+- `line_items[].store_line_item_id`
+- `line_items[].store_variant_id`
+- `line_items[].store_product_id`
+
 
 ### Updating Personalizations
 
