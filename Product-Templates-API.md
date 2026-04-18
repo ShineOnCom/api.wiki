@@ -10,3 +10,8 @@
     
     * [**GET /v1/product_templates/{product_template_id}** - Get a product template by ID](https://github.com/ShineOnCom/api/wiki/Product-Templates-API-Get-By-Id)
 
+    * [**POST /v1/product_templates/{product_template_id}/publish** - Publish a product using a Product Template ID](https://github.com/ShineOnCom/api/wiki/Publish-Product)
+
+
+
+
