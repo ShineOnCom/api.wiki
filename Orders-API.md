@@ -20,6 +20,8 @@
     
     * [**POST /v1/orders/{order_id}/cancel** - Cancel an order](https://github.com/ShineOnCom/api/wiki/Orders-API-Status#cancel-endpoint)
 
+    * [**POST /v1/orders/{order_id}/remake** - Request a remake](https://github.com/ShineOnCom/api/wiki/Remakes-API)
+
 * [**Shipment Notification**](https://github.com/ShineOnCom/api/wiki/Orders-API-Shipment-Notification)
 
 ## Your Orders
