@@ -1,7 +1,7 @@
 ### Access Token
-You should login at [https://fulfillment.shineon.com/partner/login](https://fulfillment.shineon.com/partner/login)
+You should login at [https://app.shineon.com/](https://app.shineon.com/login)
 
-And go to this page: [https://fulfillment.shineon.com/partner/api](https://fulfillment.shineon.com/partner/api)
+And go to this page: [https://app.shineon.com/api](https://app.shineon.com/api)
 
 On this page you can copy your access token.
 
