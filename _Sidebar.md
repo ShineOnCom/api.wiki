@@ -7,6 +7,7 @@ APIs
 * [SKUs](https://github.com/ShineOnCom/api/wiki/Skus-API)
 * [Renders](https://github.com/ShineOnCom/api/wiki/Renders-API)
 * [Product Templates](https://github.com/ShineOnCom/api/wiki/Product-Templates-API)
+* [Remakes](https://github.com/ShineOnCom/api/wiki/Remakes-API)
 
 Artwork
 
