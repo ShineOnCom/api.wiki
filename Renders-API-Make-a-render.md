@@ -1,7 +1,8 @@
 - Providing Artwork
     - [Using URL](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#post-with-src-prop-the-specifies-attribute)
     - [Using Base64](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#post-with-attachment-prop-the-specifies-attribute-base64-encode-image-data)
-    - [Using Random (for testing)](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#post-with-random-prop-chooses-are-random-image-from-lorempixelcom)
+    - [Using Random (for testing)](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#post-with-random-prop-chooses-a-random-placeholder-image)
+    - [Using Artwork Areas (products with more than one design)](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#post-with-artworks-for-a-product-with-more-than-one-design)
 - [Example request](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#example-request)
 - [Bad Requests](https://github.com/ShineOnCom/api/wiki/Renders-API-Make-a-render#bad-requests)
 
@@ -13,7 +14,7 @@ Here are some examples of how you may structure the body of your POST request.
 
 ```
 {
-    "src": "https://lorempixel.com/500/500",
+    "src": "https://picsum.photos/500/500",
 }
 ```
 
@@ -27,9 +28,9 @@ This option is not recommended for larger images, it'll slow down your requests 
 }
 ```
 
-#### POST with `random` prop chooses are random image from lorempixel.com
+#### POST with `random` prop chooses a random placeholder image
 
-This option is dependent on lorempixel being up and running and is purely for testing purposes.
+This option is purely for testing purposes.
 
 ```
 {
@@ -37,11 +38,28 @@ This option is dependent on lorempixel being up and running and is purely for te
 }
 ```
 
+#### POST with `artworks` for a product with more than one design
+
+A product such as a double sided ornament has an artwork area per design. Call `GET v1/renders/{render_id}` first: its `artwork_areas` field lists the areas this render draws, and each entry's `key` is what you send here.
+
+```
+{
+	"artworks": {
+		"ornament-front": "https://your-cdn/front.png",
+		"ornament-back": "https://your-cdn/back.png"
+	}
+}
+```
+
+`artworks` can be sent on its own, as above, or alongside `src`. Sent alongside, `src` fills the first area and `artworks` fills the rest; a key naming the first area replaces `src` for it.
+
+A key the render does not draw is ignored. An area that is generated rather than supplied, such as a die cut outline, is never listed and must not be sent.
+
 #### POST with optional properties to override default behavior
 
 ```
 {
-	"src": "https://lorempixel.com/500/500",
+	"src": "https://picsum.photos/500/500",
 	"output_width": 500,
 	"output_format": "jpg",
 	"output_quality": 50
@@ -54,7 +72,7 @@ This option is dependent on lorempixel being up and running and is purely for te
 
 ```
 {
-    "src": "https://lorempixel.com/500/500",
+    "src": "https://picsum.photos/500/500",
 }
 ```
 
@@ -64,6 +82,9 @@ This option is dependent on lorempixel being up and running and is purely for te
 {
     "render": {
         "id": 740,
+        "developer_notes": [
+            "The `dark_available`, `default_output_format`, `default_output_quality`, `default_output_width`, `layers`, `method`, `plain_image`, `zone` properties are deprecated."
+        ],
         "make": {
             "src": "https://s3.amazonaws.com/path-to-cdn-file.jpg",
             "meta": {
@@ -77,11 +98,13 @@ This option is dependent on lorempixel being up and running and is purely for te
         },
         "artwork": {
             "mask_src_url": "https://s3.amazonaws.com/path-to-cdn-file.png",
-            "optimized_height": 960,
-            "optimized_width": 960,
+            "height": 960,
+            "width": 960,
             "upload_min_height": 2000,
-            "upload_min_width": 2000
+            "upload_min_width": 2000,
+            "scope": "seller"
         },
+        "artwork_areas": [],
         "created_at": "2019-05-07T18:25:21+00:00",
         "dark_available": false,
         "default": true,
@@ -112,7 +135,6 @@ This option is dependent on lorempixel being up and running and is purely for te
 ```
 
 ### Bad Requests
-start
 <table>
 <thead>
 <tr>
@@ -135,7 +157,7 @@ start
 <tr>
 <td>Required Prop Missing</td>
 <td>422</td>
-<td>Provide `attachment`, `src` or `random` in request. <hr /><i>Recommendation: check the json in the body of the request.</i></td>
+<td>Provide `attachment`, `src`, `random` or `artworks` in request. <hr /><i>Recommendation: check the json in the body of the request.</i></td>
 </tr>
 <tr>
 <td>Server Failure</td>
@@ -159,4 +181,3 @@ start
 </tr>
 </tbody>
 </table>
-end
