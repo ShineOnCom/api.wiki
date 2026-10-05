@@ -14,7 +14,7 @@
         <td>
 <pre>
 "developer_notes": [
-    "The dark_available, default_output_format, default_output_quality, default_output_width, layers, method, plain_image, zone properties are deprecated."
+    "The `dark_available`, `default_output_format`, `default_output_quality`, `default_output_width`, `layers`, `method`, `plain_image`, `zone` properties are deprecated."
 ]
 </pre>
             <p>Properties that are still returned but should not be relied on.</p>
@@ -27,7 +27,7 @@
 <pre>
 "make": null
 </pre>
-<h4>On POST to the v1/renders/{render_id}/make endpoint</h4>
+<h4>On POST to the `v1/renders/{render_id}/make` endpoint</h4>
 <pre>
 "make": {
     "src": "https://s3.amazonaws.com/path-to-cdn-file.jpg",
@@ -57,7 +57,7 @@
     "scope": "seller"
 }
 </pre>
-            <p>The artwork configuration for this render. height and width are the dimensions the design should be supplied at. scope is seller or buyer, depending on who supplies it.</p>
+            <p>The artwork configuration for this render. `height` and `width` are the dimensions the design should be supplied at. `scope` is `seller` or `buyer`, depending on who supplies it.</p>
         </td>
     </tr>
     <tr>
@@ -81,7 +81,7 @@
     }
 ]
 </pre>
-            <p>The areas this render draws, for a product with more than one design. Use each key in the artworks object on the make endpoint. Empty on a product with a single design. An area that is generated rather than supplied, such as a die cut outline, is never listed.</p>
+            <p>The areas this render draws, for a product with more than one design. Use each `key` in the `artworks` object on the make endpoint. Empty on a product with a single design. An area that is generated rather than supplied, such as a die cut outline, is never listed.</p>
         </td>
     </tr>
     <tr>
@@ -162,7 +162,7 @@
 <pre>
 "method": "simple"
 </pre>
-            <p>The method of how this render is composed. e.g. simple, perspective, or plain_image. Deprecated.</p>
+            <p>The method of how this render is composed. e.g. `simple`, `perspective`, or `plain_image`. Deprecated.</p>
         </td>
     </tr>
     <tr>
