@@ -14,10 +14,16 @@
         <td>
 <pre>
 "developer_notes": [
-    "The `dark_available`, `default_output_format`, `default_output_quality`, `default_output_width`, `layers`, `method`, `plain_image`, `zone` properties are deprecated."
+    "The `dark_available`,
+     `default_output_format`,
+     `default_output_quality`,
+     `default_output_width`,
+     `layers`, `method`,
+     `plain_image`, `zone`
+     properties are deprecated."
 ]
 </pre>
-            <p>Properties that are still returned but should not be relied on.</p>
+            <p>Properties still returned that should not be relied on.</p>
         </td>
     </tr>
     <tr>
@@ -57,7 +63,9 @@
     "scope": "seller"
 }
 </pre>
-            <p>The artwork configuration for this render. `height` and `width` are the dimensions the design should be supplied at. `scope` is `seller` or `buyer`, depending on who supplies it.</p>
+            <p>The artwork configuration for this render.</p>
+            <p>`height` and `width` are the dimensions the design should be supplied at.</p>
+            <p>`scope` is `seller` or `buyer`, depending on who supplies the design.</p>
         </td>
     </tr>
     <tr>
@@ -81,7 +89,9 @@
     }
 ]
 </pre>
-            <p>The areas this render draws, for a product with more than one design. Use each `key` in the `artworks` object on the make endpoint. Empty on a product with a single design. An area that is generated rather than supplied, such as a die cut outline, is never listed.</p>
+            <p>The areas this render draws, for a product with more than one design.</p>
+            <p>Use each `key` in the `artworks` object on the make endpoint.</p>
+            <p>Empty on a product with a single design. An area that is generated rather than supplied, such as a die cut outline, is never listed.</p>
         </td>
     </tr>
     <tr>
@@ -162,7 +172,8 @@
 <pre>
 "method": "simple"
 </pre>
-            <p>The method of how this render is composed. e.g. `simple`, `perspective`, or `plain_image`. Deprecated.</p>
+            <p>The method of how this render is composed.</p>
+            <p>e.g. `simple`, `perspective`, or `plain_image`. Deprecated.</p>
         </td>
     </tr>
     <tr>
@@ -189,7 +200,8 @@
     "top_dark_src": null
 }
 </pre>
-            <p>The layers that compose the render with a make, less the artwork file itself. Deprecated.</p>
+            <p>The layers that compose the render with a make, less the artwork file itself.</p>
+            <p>Deprecated.</p>
         </td>
     </tr>
     <tr>
