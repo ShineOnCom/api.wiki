@@ -1,4 +1,3 @@
-start
 <table>
     <tbody>
     <tr>
@@ -11,13 +10,24 @@ start
         </td>
     </tr>
     <tr>
+        <td>developer_notes</td>
+        <td>
+<pre>
+"developer_notes": [
+    "The dark_available, default_output_format, default_output_quality, default_output_width, layers, method, plain_image, zone properties are deprecated."
+]
+</pre>
+            <p>Properties that are still returned but should not be relied on.</p>
+        </td>
+    </tr>
+    <tr>
         <td>make</td>
         <td>
 <h4>On GET</h4>
 <pre>
 "make": null
 </pre>
-<h4>On POST to the `v1/renders/{render_id}/make` endpoint</h4>
+<h4>On POST to the v1/renders/{render_id}/make endpoint</h4>
 <pre>
 "make": {
     "src": "https://s3.amazonaws.com/path-to-cdn-file.jpg",
@@ -40,13 +50,38 @@ start
 <pre>
 "artwork": {
     "mask_src_url": "https://s3.amazonaws.com/path-to-file.png",
-    "optimized_height": 960,
-    "optimized_width": 960,
+    "height": 960,
+    "width": 960,
     "upload_min_height": 2000,
-    "upload_min_width": 2000
+    "upload_min_width": 2000,
+    "scope": "seller"
 }
 </pre>
-            <p>The artwork configuration for this render</p>
+            <p>The artwork configuration for this render. height and width are the dimensions the design should be supplied at. scope is seller or buyer, depending on who supplies it.</p>
+        </td>
+    </tr>
+    <tr>
+        <td>artwork_areas</td>
+        <td>
+<pre>
+"artwork_areas": [
+    {
+        "key": "ornament-front",
+        "name": "Bulb Ornament Front",
+        "required": true,
+        "width": 2240,
+        "height": 2240
+    },
+    {
+        "key": "ornament-back",
+        "name": "Bulb Ornament Back",
+        "required": false,
+        "width": 2240,
+        "height": 2240
+    }
+]
+</pre>
+            <p>The areas this render draws, for a product with more than one design. Use each key in the artworks object on the make endpoint. Empty on a product with a single design. An area that is generated rather than supplied, such as a die cut outline, is never listed.</p>
         </td>
     </tr>
     <tr>
@@ -55,7 +90,7 @@ start
 <pre>
 "dark_available": false
 </pre>
-            <p>If a dark version is available</p>
+            <p>If a dark version is available. Deprecated.</p>
         </td>
     </tr>
     <tr>
@@ -73,7 +108,7 @@ start
 <pre>
 "default_output_format": "png"
 </pre>
-            <p>The default output format</p>
+            <p>The default output format. Deprecated.</p>
         </td>
     </tr>
     <tr>
@@ -82,7 +117,7 @@ start
 <pre>
 "default_output_quality": 85
 </pre>
-            <p>The default output quality</p>
+            <p>The default output quality. Deprecated.</p>
         </td>
     </tr>
     <tr>
@@ -91,7 +126,7 @@ start
 <pre>
 "default_output_width": 1000
 </pre>
-            <p>The default output width</p>
+            <p>The default output width. Deprecated.</p>
         </td>
     </tr>
     <tr>
@@ -127,7 +162,7 @@ start
 <pre>
 "method": "simple"
 </pre>
-            <p>The method of how this render is composed. e.g. `simple`, `perspective`, or `plain_image`</p>
+            <p>The method of how this render is composed. e.g. simple, perspective, or plain_image. Deprecated.</p>
         </td>
     </tr>
     <tr>
@@ -141,7 +176,7 @@ start
     "offset_y": "344.0000"
 }
 </pre>
-            <p>The zone in which an artwork will be placed with a make.</p>
+            <p>The zone in which an artwork will be placed with a make. Deprecated.</p>
         </td>
     </tr>
     <tr>
@@ -154,7 +189,7 @@ start
     "top_dark_src": null
 }
 </pre>
-            <p>The layers that compose the render with a make, less the artwork file itself.</p>
+            <p>The layers that compose the render with a make, less the artwork file itself. Deprecated.</p>
         </td>
     </tr>
     <tr>
@@ -172,7 +207,7 @@ start
 <pre>
 "plain_image": false
 </pre>
-            <p>A boolean with explicit states whether is a plain image or not.</p>
+            <p>A boolean with explicit states whether is a plain image or not. Deprecated.</p>
         </td>
     </tr>
     <tr>
@@ -203,4 +238,3 @@ start
         </td>
     </tr>
 </table>
-end
